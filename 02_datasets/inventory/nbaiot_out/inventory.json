@@ -1,0 +1,733 @@
+{
+ "checks": {
+  "files": 89,
+  "same_columns_all_files": true,
+  "n_features": 115,
+  "features_csv_rows": 115,
+  "rows_match_data_summary": true,
+  "total_rows": 7062606,
+  "readme_total": 7062606,
+  "nan_total": 0,
+  "inf_total": 0,
+  "cross_file_duplicate_unique_rows": {
+   "multi_device|same_label": 1871053
+  }
+ },
+ "devices": [
+  {
+   "device_id": 1,
+   "name": "Danmini_Doorbell",
+   "benign": 49548,
+   "benign_dup_within": 9153,
+   "gafgyt": 316650,
+   "gafgyt_files": 5,
+   "mirai": 652100,
+   "mirai_files": 5
+  },
+  {
+   "device_id": 2,
+   "name": "Ecobee_Thermostat",
+   "benign": 13113,
+   "benign_dup_within": 2,
+   "gafgyt": 310630,
+   "gafgyt_files": 5,
+   "mirai": 512133,
+   "mirai_files": 5
+  },
+  {
+   "device_id": 3,
+   "name": "Ennio_Doorbell",
+   "benign": 39100,
+   "benign_dup_within": 3690,
+   "gafgyt": 316400,
+   "gafgyt_files": 5,
+   "mirai": 0,
+   "mirai_files": 0
+  },
+  {
+   "device_id": 4,
+   "name": "Philips_B120N10_Baby_Monitor",
+   "benign": 175240,
+   "benign_dup_within": 10099,
+   "gafgyt": 312723,
+   "gafgyt_files": 5,
+   "mirai": 610714,
+   "mirai_files": 5
+  },
+  {
+   "device_id": 5,
+   "name": "Provision_PT_737E_Security_Camera",
+   "benign": 62154,
+   "benign_dup_within": 6985,
+   "gafgyt": 330096,
+   "gafgyt_files": 5,
+   "mirai": 436010,
+   "mirai_files": 5
+  },
+  {
+   "device_id": 6,
+   "name": "Provision_PT_838_Security_Camera",
+   "benign": 98514,
+   "benign_dup_within": 4519,
+   "gafgyt": 309040,
+   "gafgyt_files": 5,
+   "mirai": 429337,
+   "mirai_files": 5
+  },
+  {
+   "device_id": 7,
+   "name": "Samsung_SNH_1011_N_Webcam",
+   "benign": 52150,
+   "benign_dup_within": 2591,
+   "gafgyt": 323072,
+   "gafgyt_files": 5,
+   "mirai": 0,
+   "mirai_files": 0
+  },
+  {
+   "device_id": 8,
+   "name": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+   "benign": 46585,
+   "benign_dup_within": 3801,
+   "gafgyt": 303223,
+   "gafgyt_files": 5,
+   "mirai": 513248,
+   "mirai_files": 5
+  },
+  {
+   "device_id": 9,
+   "name": "SimpleHome_XCS7_1003_WHT_Security_Camera",
+   "benign": 19528,
+   "benign_dup_within": 1592,
+   "gafgyt": 316438,
+   "gafgyt_files": 5,
+   "mirai": 514860,
+   "mirai_files": 5
+  }
+ ],
+ "files": [
+  {
+   "file": "1.benign.csv",
+   "rows": 49548,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 9153
+  },
+  {
+   "file": "1.gafgyt.combo.csv",
+   "rows": 59718,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "1.gafgyt.junk.csv",
+   "rows": 29068,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "1.gafgyt.scan.csv",
+   "rows": 29849,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "1.gafgyt.tcp.csv",
+   "rows": 92141,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 6914
+  },
+  {
+   "file": "1.gafgyt.udp.csv",
+   "rows": 105874,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 5692
+  },
+  {
+   "file": "1.mirai.ack.csv",
+   "rows": 102195,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "1.mirai.scan.csv",
+   "rows": 107685,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "1.mirai.syn.csv",
+   "rows": 122573,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "1.mirai.udp.csv",
+   "rows": 237665,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "1.mirai.udpplain.csv",
+   "rows": 81982,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "2.benign.csv",
+   "rows": 13113,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 2
+  },
+  {
+   "file": "2.gafgyt.combo.csv",
+   "rows": 53012,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "2.gafgyt.junk.csv",
+   "rows": 30312,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "2.gafgyt.scan.csv",
+   "rows": 27494,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "2.gafgyt.tcp.csv",
+   "rows": 95021,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 7144
+  },
+  {
+   "file": "2.gafgyt.udp.csv",
+   "rows": 104791,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 5596
+  },
+  {
+   "file": "2.mirai.ack.csv",
+   "rows": 113285,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "2.mirai.scan.csv",
+   "rows": 43192,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "2.mirai.syn.csv",
+   "rows": 116807,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "2.mirai.udp.csv",
+   "rows": 151481,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "2.mirai.udpplain.csv",
+   "rows": 87368,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "3.benign.csv",
+   "rows": 39100,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 3690
+  },
+  {
+   "file": "3.gafgyt.combo.csv",
+   "rows": 53014,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "3.gafgyt.junk.csv",
+   "rows": 29797,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "3.gafgyt.scan.csv",
+   "rows": 28120,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "3.gafgyt.tcp.csv",
+   "rows": 101536,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 7633
+  },
+  {
+   "file": "3.gafgyt.udp.csv",
+   "rows": 103933,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 5578
+  },
+  {
+   "file": "4.benign.csv",
+   "rows": 175240,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 10099
+  },
+  {
+   "file": "4.gafgyt.combo.csv",
+   "rows": 58152,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "4.gafgyt.junk.csv",
+   "rows": 28349,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "4.gafgyt.scan.csv",
+   "rows": 27859,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "4.gafgyt.tcp.csv",
+   "rows": 92581,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 6953
+  },
+  {
+   "file": "4.gafgyt.udp.csv",
+   "rows": 105782,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 5689
+  },
+  {
+   "file": "4.mirai.ack.csv",
+   "rows": 91123,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "4.mirai.scan.csv",
+   "rows": 103621,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "4.mirai.syn.csv",
+   "rows": 118128,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "4.mirai.udp.csv",
+   "rows": 217034,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "4.mirai.udpplain.csv",
+   "rows": 80808,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "5.benign.csv",
+   "rows": 62154,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 6985
+  },
+  {
+   "file": "5.gafgyt.combo.csv",
+   "rows": 61380,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "5.gafgyt.junk.csv",
+   "rows": 30898,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "5.gafgyt.scan.csv",
+   "rows": 29297,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "5.gafgyt.tcp.csv",
+   "rows": 104510,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 7852
+  },
+  {
+   "file": "5.gafgyt.udp.csv",
+   "rows": 104011,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 5587
+  },
+  {
+   "file": "5.mirai.ack.csv",
+   "rows": 60554,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "5.mirai.scan.csv",
+   "rows": 96781,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "5.mirai.syn.csv",
+   "rows": 65746,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "5.mirai.udp.csv",
+   "rows": 156248,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "5.mirai.udpplain.csv",
+   "rows": 56681,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "6.benign.csv",
+   "rows": 98514,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 4519
+  },
+  {
+   "file": "6.gafgyt.combo.csv",
+   "rows": 57530,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "6.gafgyt.junk.csv",
+   "rows": 29068,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "6.gafgyt.scan.csv",
+   "rows": 28397,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "6.gafgyt.tcp.csv",
+   "rows": 89387,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 6700
+  },
+  {
+   "file": "6.gafgyt.udp.csv",
+   "rows": 104658,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 5630
+  },
+  {
+   "file": "6.mirai.ack.csv",
+   "rows": 57997,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "6.mirai.scan.csv",
+   "rows": 97096,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "6.mirai.syn.csv",
+   "rows": 61851,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "6.mirai.udp.csv",
+   "rows": 158608,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "6.mirai.udpplain.csv",
+   "rows": 53785,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "7.benign.csv",
+   "rows": 52150,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 2591
+  },
+  {
+   "file": "7.gafgyt.combo.csv",
+   "rows": 58669,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "7.gafgyt.junk.csv",
+   "rows": 28305,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "7.gafgyt.scan.csv",
+   "rows": 27698,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "7.gafgyt.tcp.csv",
+   "rows": 97783,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 7329
+  },
+  {
+   "file": "7.gafgyt.udp.csv",
+   "rows": 110617,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 5934
+  },
+  {
+   "file": "8.benign.csv",
+   "rows": 46585,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 3801
+  },
+  {
+   "file": "8.gafgyt.combo.csv",
+   "rows": 54283,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "8.gafgyt.junk.csv",
+   "rows": 28579,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "8.gafgyt.scan.csv",
+   "rows": 27825,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "8.gafgyt.tcp.csv",
+   "rows": 88816,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 6669
+  },
+  {
+   "file": "8.gafgyt.udp.csv",
+   "rows": 103720,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 5539
+  },
+  {
+   "file": "8.mirai.ack.csv",
+   "rows": 111480,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "8.mirai.scan.csv",
+   "rows": 45930,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "8.mirai.syn.csv",
+   "rows": 125715,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "8.mirai.udp.csv",
+   "rows": 151879,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "8.mirai.udpplain.csv",
+   "rows": 78244,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "9.benign.csv",
+   "rows": 19528,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 1592
+  },
+  {
+   "file": "9.gafgyt.combo.csv",
+   "rows": 59398,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "9.gafgyt.junk.csv",
+   "rows": 27413,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "9.gafgyt.scan.csv",
+   "rows": 28572,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "9.gafgyt.tcp.csv",
+   "rows": 98075,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 7366
+  },
+  {
+   "file": "9.gafgyt.udp.csv",
+   "rows": 102980,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 5542
+  },
+  {
+   "file": "9.mirai.ack.csv",
+   "rows": 107187,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "9.mirai.scan.csv",
+   "rows": 43674,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "9.mirai.syn.csv",
+   "rows": 122479,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "9.mirai.udp.csv",
+   "rows": 157084,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  },
+  {
+   "file": "9.mirai.udpplain.csv",
+   "rows": 84436,
+   "nan": 0,
+   "inf": 0,
+   "dup_within": 0
+  }
+ ]
+}

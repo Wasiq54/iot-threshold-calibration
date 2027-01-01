@@ -1,0 +1,16 @@
+Contrast,Dataset,Devices with D_d<0,Median D_d (pp),One-sided p
+A4 vs C4 (primary),N-BaIoT,9/9,"−8.3 [−9.1, −2.2]",0.002
+,UNSW-IoTraffic,24/25,"−6.2 [−11.0, −3.8]",6.0e−8
+A4 vs k=1 baseline,N-BaIoT,9/9,−11.2,0.002
+,UNSW-IoTraffic,24/25,−9.9,6.0e−8
+A2 vs C2,N-BaIoT,9/9,−5.7,0.002
+,UNSW-IoTraffic,25/25,−5.2,3.0e−8
+A4 vs T1000 (target data),N-BaIoT,2/9,0.5,0.850
+,UNSW-IoTraffic,10/25,0.3,0.729
+"A4 vs T1000, dedup-T",N-BaIoT,1/9,2.5,0.980
+A4 vs T300,N-BaIoT,5/9,0.0,0.410
+,UNSW-IoTraffic,12/25,0.1,0.396
+"A4 vs T300, dedup-T",N-BaIoT,4/9,0.6,0.715
+A4 vs T100,N-BaIoT,6/9,−1.0,0.248
+,UNSW-IoTraffic,16/25,−0.6,0.105
+"A4 vs T100, dedup-T",N-BaIoT,5/9,−0.1,0.500

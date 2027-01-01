@@ -1,0 +1,27 @@
+\begin{tabular}{llccc}
+\toprule
+Contrast & Dataset & Devices with $D_d<0$ & Median $D_d$ (pp) & One-sided $p$ \\
+\midrule
+A4 vs C4 (primary) & N-BaIoT & 9/9 & \ensuremath{-}8.3 [\ensuremath{-}9.1, \ensuremath{-}2.2] & 0.002 \\
+ & UNSW-IoTraffic & 24/25 & \ensuremath{-}6.2 [\ensuremath{-}11.0, \ensuremath{-}3.8] & \ensuremath{6.0\times 10^{-8}} \\
+\addlinespace
+A4 vs $k{=}1$ baseline & N-BaIoT & 9/9 & \ensuremath{-}11.2 & 0.002 \\
+ & UNSW-IoTraffic & 24/25 & \ensuremath{-}9.9 & \ensuremath{6.0\times 10^{-8}} \\
+\addlinespace
+A2 vs C2 & N-BaIoT & 9/9 & \ensuremath{-}5.7 & 0.002 \\
+ & UNSW-IoTraffic & 25/25 & \ensuremath{-}5.2 & \ensuremath{3.0\times 10^{-8}} \\
+\addlinespace
+A4 vs T1000 (target data) & N-BaIoT & 2/9 & 0.5 & 0.850 \\
+ & UNSW-IoTraffic & 10/25 & 0.3 & 0.729 \\
+\addlinespace
+A4 vs T1000, dedup-T & N-BaIoT & 1/9 & 2.5 & 0.980 \\
+\addlinespace
+A4 vs T300 & N-BaIoT & 5/9 & 0.0 & 0.410 \\
+ & UNSW-IoTraffic & 12/25 & 0.1 & 0.396 \\
+\addlinespace
+A4 vs T300, dedup-T & N-BaIoT & 4/9 & 0.6 & 0.715 \\
+A4 vs T100 & N-BaIoT & 6/9 & \ensuremath{-}1.0 & 0.248 \\
+ & UNSW-IoTraffic & 16/25 & \ensuremath{-}0.6 & 0.105 \\
+A4 vs T100, dedup-T & N-BaIoT & 5/9 & \ensuremath{-}0.1 & 0.500 \\
+\bottomrule
+\end{tabular}

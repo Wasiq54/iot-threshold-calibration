@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+02_datasets/downloads/
+02_datasets/tools/
+04_studies/*/data/scores*/
+04_studies/*/data/processed_unsw/
+*.npy
+*.npz

@@ -1,0 +1,6 @@
+pass 1: 4666750 parsed, 0 skipped, s = 24 (102 s)
+pass 2: 1000000/4666750 packets (306 s)
+pass 2: 2000000/4666750 packets (499 s)
+pass 2: 3000000/4666750 packets (692 s)
+pass 2: 4000000/4666750 packets (886 s)
+done: 194448 rows, 1020.5 s

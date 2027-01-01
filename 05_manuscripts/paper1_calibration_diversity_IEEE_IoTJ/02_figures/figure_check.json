@@ -1,0 +1,71 @@
+{
+ "passed": true,
+ "figures": [
+  {
+   "figure": "Fig1_study_design_v3",
+   "width_mm": 165.1,
+   "height_mm": 96.0,
+   "png_dpi": 600,
+   "tiff_dpi": 600,
+   "fonts_embedded": true,
+   "min_font_pt": 8.0,
+   "overlaps": [],
+   "outside": [],
+   "outside_box": [],
+   "problems": [],
+   "passed": true,
+   "png_sha256": "eaa900a2743c752ff3f2006fda50bcaa705a95a83679eb757ec8b0ab971a2691"
+  },
+  {
+   "figure": "Fig2_false_alarm_rates_v2",
+   "width_mm": 165.1,
+   "height_mm": 72.0,
+   "png_dpi": 600,
+   "tiff_dpi": 600,
+   "fonts_embedded": true,
+   "min_font_pt": 8.0,
+   "overlaps": [],
+   "outside": [],
+   "outside_box": [],
+   "problems": [],
+   "passed": true,
+   "png_sha256": "30fcad7e20074fc03ceb0a3d5ed64a54f04d288fe2ec76d1ca87aee6fd815f04"
+  },
+  {
+   "figure": "Fig3_per_device_difference_v2",
+   "width_mm": 165.1,
+   "height_mm": 70.0,
+   "png_dpi": 600,
+   "tiff_dpi": 600,
+   "fonts_embedded": true,
+   "min_font_pt": 8.0,
+   "overlaps": [],
+   "outside": [],
+   "outside_box": [],
+   "problems": [],
+   "passed": true,
+   "png_sha256": "9e230490b571c45f83f0a8a7cf40a433dc647d43959e25d023e5b86abed16a9e"
+  },
+  {
+   "figure": "Fig4_robustness_grid_v5",
+   "width_mm": 165.1,
+   "height_mm": 126.0,
+   "png_dpi": 600,
+   "tiff_dpi": 600,
+   "fonts_embedded": true,
+   "min_font_pt": 8.0,
+   "overlaps": [],
+   "outside": [],
+   "outside_box": [],
+   "problems": [],
+   "passed": true,
+   "png_sha256": "0965697f907440a1c6cb2f63fd8ac3d84f0a80a4a4aa6a583e6b7e8ab5515ac7"
+  }
+ ],
+ "inspected_by_eye": [
+  "Fig1_study_design_v3",
+  "Fig2_false_alarm_rates_v2",
+  "Fig3_per_device_difference_v2",
+  "Fig4_robustness_grid_v5"
+ ]
+}

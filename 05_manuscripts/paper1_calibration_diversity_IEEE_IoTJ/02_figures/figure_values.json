@@ -1,0 +1,67 @@
+{
+ "versions": {
+  "Fig1_study_design": "v3",
+  "Fig2_false_alarm_rates": "v2",
+  "Fig3_per_device_difference": "v2",
+  "Fig4_robustness_grid": "v5"
+ },
+ "sources": {
+  "decision.json": "04_studies/2026-12_nbaiot_calibration/results/decision.json",
+  "decision_unsw.json": "04_studies/2026-12_nbaiot_calibration/results/decision_unsw.json",
+  "s6_posthoc.json": "04_studies/2026-12_nbaiot_calibration/results/s6_posthoc.json",
+  "s6_nbaiot.json": "04_studies/2026-12_nbaiot_calibration/results/s6_nbaiot.json",
+  "step5_summary.csv": "04_studies/2026-12_nbaiot_calibration/results/step5_summary.csv",
+  "s6_unsw_summary.csv": "04_studies/2026-12_nbaiot_calibration/results/s6_unsw_summary.csv"
+ },
+ "values": {
+  "Fig1_study_design": {
+   "content": "design only (protocol \u00a74\u20135, amendment 02 \u00a74); v3 layout after the user's sample papers"
+  },
+  "Fig2_false_alarm_rates": {
+   "nbaiot": {
+    "base1": 16.87871211022479,
+    "C4": 14.194691805656259,
+    "A4": 3.52193423723838,
+    "T1000": 3.35695141406816
+   },
+   "unsw": {
+    "base1": 13.340047638773811,
+    "C4": 10.2988046092544,
+    "A4": 3.04463459793601,
+    "T1000": 4.47806117647058
+   }
+  },
+  "Fig3_per_device_difference": {
+   "nbaiot": {
+    "n_negative": 9,
+    "n": 9,
+    "median_pp": -8.347704199000093,
+    "ci_pp": [
+     -9.0878160650216,
+     -2.227125189646453
+    ]
+   },
+   "unsw": {
+    "n_negative": 24,
+    "n": 25,
+    "median_pp": -6.195926815796741,
+    "ci_pp": [
+     -10.953277765693652,
+     -3.7707228915662636
+    ]
+   }
+  },
+  "Fig4_robustness_grid": {
+   "nbaiot": {
+    "cells": 48,
+    "cells_negative_median": 48,
+    "cells_marked_partial": 8
+   },
+   "unsw": {
+    "cells": 24,
+    "cells_negative_median": 24
+   },
+   "vmax_pp": 12
+  }
+ }
+}

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: If you use this code or these results, please cite this record.
+type: software
+title: "Code and results for: Does Device Diversity in Threshold Calibration Reduce False Alarms on Unseen IoT Devices? A Fixed-Budget Study with a Frozen Protocol"
+license: MIT
+doi: 10.5281/zenodo.25844254
+repository-code: "https://github.com/Wasiq54/iot-threshold-calibration"
+authors:
+  - family-names: "Aslam"
+    given-names: "Wasiq"
+    orcid: "https://orcid.org/0009-0008-6961-8315"
+  - family-names: "Aslam"
+    given-names: "Fahad"
+    orcid: "https://orcid.org/0000-0003-2881-6901"
+  - family-names: "Raza"
+    given-names: "Ali"
+    orcid: "https://orcid.org/0000-0002-0591-1511"
+  - family-names: "Naseem"
+    given-names: "Afshan"
+    orcid: "https://orcid.org/0009-0003-1452-6310"
+  - family-names: "Das"
+    given-names: "Ashok Kumar"
+    orcid: "https://orcid.org/0000-0002-5196-9589"
+  - family-names: "Mahmood"
+    given-names: "Jabar"
+    orcid: "https://orcid.org/0000-0002-2872-0734"
+  - family-names: "Ullah"
+    given-names: "Insaf"
+    orcid: "https://orcid.org/0009-0008-7095-3831"
+  - family-names: "Chaudhry"
+    given-names: "Shehzad Ashraf"
+    orcid: "https://orcid.org/0000-0002-9321-6956"

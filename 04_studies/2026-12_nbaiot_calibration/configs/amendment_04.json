@@ -1,0 +1,34 @@
+{
+ "document": "amendments/amendment_04_2026-12-15.md",
+ "date": "2026-12-15",
+ "reason": "S4b review round 1 FAIL: attack/probe episodes inside the 'benign' UNSW captures (checkpoints/step4b_review_round1_FAIL.md)",
+ "episode_rule": {
+  "unit": "(device, source IPv4 address) for frames sent to the device",
+  "flagged_minute": "UTC clock minute floor(ts/60) with >= syn_per_min TCP SYN (SYN set, ACK clear) or >= echo_per_min ICMP echo requests from the source, or SYNs to >= distinct_syn_ports_per_min distinct device TCP ports",
+  "syn_per_min": 300,
+  "echo_per_min": 300,
+  "distinct_syn_ports_per_min": 100,
+  "join_gap_s": 3600,
+  "margin_s": 600,
+  "window": "[first flagged minute start - margin_s, last flagged minute start + 60 + margin_s)",
+  "removed": "inside the window: IPv4 frames with source or destination address = the source; ARP frames with sender or target protocol address = the source",
+  "applied_to": "all 25 devices; flagged frames are skipped by the extractor (v3), never rewritten to a new pcap"
+ },
+ "expected_flagged_from_diagnostic": {
+  "BelkinWemoSwitch": ["192.168.1.225"],
+  "HPPrinter": ["149.171.37.113"],
+  "NestProtect": ["192.168.1.211"],
+  "iHome": ["192.168.1.167"]
+ },
+ "sensitivity_feature_sets": {
+  "F90": {"definition": "F100 without the 10 *_pcc columns", "partitions": 5}
+ },
+ "dependence": {
+  "partner_share": 0.05,
+  "definition": "devices i, j are partners if frames with the other's MAC as peer are >= partner_share of i's or of j's frames (original captures); the cluster is a connected component of size >= 2",
+  "expected_cluster": ["BelkinCamera", "BelkinWemoMotionSensor", "BelkinWemoSwitch", "PhilipsHue", "SamsungCamera"],
+  "sensitivity": "A4 vs C4 in the primary setting over the test devices outside the cluster: n_negative, n, share negative, median D_d and the exact one-sided Wilcoxon p over these devices; descriptive, no new decision rule"
+ },
+ "pcc_report": {"threshold_abs": 3.0, "note": "N-BaIoT maximum |pcc| is 2.81; report per device and column the share of rows above the threshold"},
+ "pin_outputs": "after the S4b gate passes, sha256 of data/processed_unsw/*, configs/unsw_drop_rows.json, configs/unsw_episodes.json, results/s4b_unsw_audit.json, results/s4b_traffic_scan.json are added to configs/frozen_hashes.json (checked at S6 entry)"
+}

@@ -1,0 +1,59 @@
+{
+ "note": "Secondary, descriptive (amendment 03 \u00a74). Simulated traffic, one 2-hour window, 5 folds.",
+ "inputs_sha256": {
+  "sweep_draws.csv.gz": "95b83cbbea9152d3496728bdde9ba91935838c5c96fd5173cfb27dd07cd5300d",
+  "exploratory_oracle.csv": "6038e0962b07a5aed5476e59ca6df19de14c98ec0a103061aea692206d828345",
+  "decision.json": "819b6b892973d7eb9ca1ca590368519f60b4c2dd62675cabbdc4f952184171a0"
+ },
+ "pilot_preregistered_decision": null,
+ "alpha": 0.01,
+ "headline_k": 8,
+ "headline_medians_over_folds": {
+  "mlp_A": {
+   "absdev": 0.01,
+   "signed": -0.01,
+   "p_over2a": 0.0,
+   "regret": 0.999989027809018
+  },
+  "mlp_B": {
+   "absdev": 0.02431549700874366,
+   "signed": 0.009665497008743662,
+   "p_over2a": 0.2675,
+   "regret": 0.0
+  },
+  "mlp_C": {
+   "absdev": 0.012809583525080532,
+   "signed": -0.006140416474919469,
+   "p_over2a": 0.0525,
+   "regret": 0.525356020166887
+  },
+  "rf_A": {
+   "absdev": 0.01,
+   "signed": -0.01,
+   "p_over2a": 0.0,
+   "regret": 5.8285482139930345e-05
+  },
+  "rf_B": {
+   "absdev": 0.0369851213782302,
+   "signed": 0.0369851213782302,
+   "p_over2a": 1.0,
+   "regret": -5.486095491002985e-06
+  },
+  "rf_C": {
+   "absdev": 0.018162999216914635,
+   "signed": 0.004212999216914635,
+   "p_over2a": 0.3025,
+   "regret": 8.375222076029143e-05
+  }
+ },
+ "base_k1_medians_over_folds": {
+  "mlp": {
+   "absdev": 0.013746111366774044,
+   "regret": 0.537847064115998
+  },
+  "rf": {
+   "absdev": 0.018972552858261542,
+   "regret": 0.00010104838073987654
+  }
+ }
+}

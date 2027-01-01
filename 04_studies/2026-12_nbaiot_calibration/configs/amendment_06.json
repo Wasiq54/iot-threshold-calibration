@@ -1,0 +1,29 @@
+{
+ "document": "amendments/amendment_06_2026-12-15.md",
+ "written": "2026-12-15 06:52",
+ "truncation_rule": {
+  "applies_to": "every device with at least one arp_spoof episode (amendment 05 rule with the deviation S4b-03 window)",
+  "cut": "t0 of the device's earliest arp_spoof episode (the window start)",
+  "removed": "every frame with timestamp >= cut (the capture is truncated); features of earlier frames are unchanged",
+  "episode": {
+   "kind": "truncate",
+   "t0": "cut"
+  },
+  "reason": "a man-in-the-middle intercepts the device's own sessions and changes its later behaviour; frame-level removal cannot remove that aftermath"
+ },
+ "spoof_window_rule_s4b03": {
+  "session_gap_s": 600,
+  "margin_s": 600,
+  "join_gap_s": 3600,
+  "window": "claims of one non-gateway MAC joined when gaps <= join_gap_s; extended over the MAC's frames while consecutive frames are <= session_gap_s apart (the session); widened by margin_s on each side"
+ },
+ "expected_truncation_from_diagnostic": {
+  "BelkinCamera": 1489634992.821056
+ },
+ "check_additions": {
+  "independent_sets": "check derives, from all frames with its own reader, the IPv4 sources with a flagged minute and the MACs claiming the gateway IP, and compares them with the scan",
+  "truncation": "the truncate episode exists exactly for devices with an arp_spoof episode, at the earliest window start, and equals expected_truncation_from_diagnostic"
+ },
+ "pinning_completeness": "manifest keys must equal the expected set: every top-level file in data/processed_unsw/ plus configs/unsw_drop_rows.json, configs/unsw_episodes.json, results/s4b_unsw_audit.json, results/s4b_traffic_scan.json, checkpoints/step4b_check.json; an empty or incomplete manifest fails",
+ "unchanged": "hypothesis, primary setting, primary data definition (F100 rows of the amendment-02 devices), decision rule, models, sensitivities"
+}

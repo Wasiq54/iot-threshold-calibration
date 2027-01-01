@@ -1,0 +1,1465 @@
+{
+ "devices": {
+  "0": {
+   "name": "AmazonEcho",
+   "pcap": "AmazonEcho_44650d56ccd3.pcap",
+   "frames": 4666750,
+   "mac_share": 1.0,
+   "t_first": 1475244002.820351,
+   "t_last": 1490360411.95797,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 11,
+    "echo": 1,
+    "ports": 1
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     4583542
+    ],
+    [
+     "0017882b9a25",
+     47273
+    ],
+    [
+     "14cc205133e9",
+     11289
+    ],
+    [
+     "01005e000016",
+     8548
+    ],
+    [
+     "01005e7ffffa",
+     6208
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 49,
+    "max_echo_reply_src_min": 40,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 49,
+    "max_echo_reply_src_min": 40,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "1": {
+   "name": "AugustDoorBell",
+   "pcap": "AugustDoorBell_e076d03f00ae.pcap",
+   "frames": 20040732,
+   "mac_share": 1.0,
+   "t_first": 1480645551.523708,
+   "t_last": 1492091992.216794,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 10,
+    "echo": 1,
+    "ports": 2
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     19876779
+    ],
+    [
+     "3333ff3f00ae",
+     64318
+    ],
+    [
+     "3333ff0003af",
+     17034
+    ],
+    [
+     "b4cef6a7a3c2",
+     16585
+    ],
+    [
+     "14cc205133e9",
+     15694
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 92,
+    "max_echo_reply_src_min": 6,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 14,
+    "public_via_share": 6.985772775166097e-07
+   },
+   "guards_kept": {
+    "max_udp_src_min": 92,
+    "max_echo_reply_src_min": 6,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 14,
+    "public_via_share": 6.985772775166097e-07
+   }
+  },
+  "2": {
+   "name": "AwairAirQuality",
+   "pcap": "AwairAirQuality_70886b100fc6.pcap",
+   "frames": 906079,
+   "mac_share": 1.0,
+   "t_first": 1478777315.52524,
+   "t_last": 1488871541.152215,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 1,
+    "echo": 1,
+    "ports": 1
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     902599
+    ],
+    [
+     "14cc205133e9",
+     3357
+    ],
+    [
+     "ffffffffffff",
+     112
+    ],
+    [
+     "28cfe916fc35",
+     7
+    ],
+    [
+     "0821ef3bfce3",
+     4
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 6,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 6,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "3": {
+   "name": "BelkinCamera",
+   "pcap": "BelkinCamera_b4750eece5a9.pcap",
+   "frames": 663382,
+   "mac_share": 1.0,
+   "t_first": 1487682002.129212,
+   "t_last": 1489650109.041913,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 64,
+    "echo": 1,
+    "ports": 1
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     328953
+    ],
+    [
+     "ec1a59832811",
+     212903
+    ],
+    [
+     "00166cab6b88",
+     65455
+    ],
+    [
+     "ec1a5979f489",
+     28647
+    ],
+    [
+     "01005e7ffffa",
+     10397
+    ]
+   ],
+   "episodes": [
+    {
+     "kind": "arp_spoof",
+     "mac": "24:fd:52:f0:4c:23",
+     "t0": 1489634992.821056,
+     "t1": 1489638245.937309,
+     "n_claims": 65,
+     "n_public_via": 1106,
+     "session": [
+      1489635592.821056,
+      1489637645.937309
+     ]
+    },
+    {
+     "kind": "truncate",
+     "t0": 1489634992.821056
+    }
+   ],
+   "excluded": 7248,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 34,
+    "max_echo_reply_src_min": 9,
+    "gw_claims_by_other": 65,
+    "public_via_non_gateway": 1106,
+    "public_via_share": 0.0016672143651772283
+   },
+   "guards_kept": {
+    "max_udp_src_min": 31,
+    "max_echo_reply_src_min": 9,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "4": {
+   "name": "BelkinWemoMotionSensor",
+   "pcap": "BelkinWemoMotionSensor_ec1a59832811.pcap",
+   "frames": 5921154,
+   "mac_share": 1.0,
+   "t_first": 1475244019.456999,
+   "t_last": 1488871547.539956,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 95,
+    "echo": 1,
+    "ports": 2
+   },
+   "top_peers": [
+    [
+     "ec1a5979f489",
+     2694111
+    ],
+    [
+     "14cc205133ea",
+     1762077
+    ],
+    [
+     "00166cab6b88",
+     626361
+    ],
+    [
+     "0017882b9a25",
+     405821
+    ],
+    [
+     "b4750eece5a9",
+     138395
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 24,
+    "max_echo_reply_src_min": 6,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 1,
+    "public_via_share": 1.6888599756061065e-07
+   },
+   "guards_kept": {
+    "max_udp_src_min": 24,
+    "max_echo_reply_src_min": 6,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 1,
+    "public_via_share": 1.6888599756061065e-07
+   }
+  },
+  "5": {
+   "name": "BelkinWemoSwitch",
+   "pcap": "BelkinWemoSwitch_ec1a5979f489.pcap",
+   "frames": 4273643,
+   "mac_share": 1.0,
+   "t_first": 1475244019.541036,
+   "t_last": 1490261360.832981,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 108,
+    "echo": 2,
+    "ports": 3
+   },
+   "top_peers": [
+    [
+     "ec1a59832811",
+     2758767
+    ],
+    [
+     "14cc205133ea",
+     1189076
+    ],
+    [
+     "3333ff79f489",
+     61823
+    ],
+    [
+     "333300000002",
+     60095
+    ],
+    [
+     "3333ff000000",
+     60054
+    ]
+   ],
+   "episodes": [
+    {
+     "src": "192.168.1.225",
+     "first_min": 24837425,
+     "last_min": 24837425,
+     "t0": 1490244900,
+     "t1": 1490246160,
+     "n_flagged_minutes": 1,
+     "max_syn": 2034,
+     "max_echo": 0,
+     "max_ports": 4
+    }
+   ],
+   "excluded": 16158,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 33,
+    "max_echo_reply_src_min": 6,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 4,
+    "public_via_share": 9.359696165543074e-07
+   },
+   "guards_kept": {
+    "max_udp_src_min": 33,
+    "max_echo_reply_src_min": 6,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 4,
+    "public_via_share": 9.359696165543074e-07
+   }
+  },
+  "6": {
+   "name": "CanaryCamera",
+   "pcap": "CanaryCamera_7c70bc5d5edc.pcap",
+   "frames": 6131096,
+   "mac_share": 1.0,
+   "t_first": 1479779216.44891,
+   "t_last": 1488686358.149493,
+   "truncated_tail": true,
+   "max_unflagged": {
+    "syn": 0,
+    "echo": 1,
+    "ports": 0
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     6130525
+    ],
+    [
+     "14cc205133e9",
+     553
+    ],
+    [
+     "ffffffffffff",
+     18
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 13,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 13,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "7": {
+   "name": "HPPrinter",
+   "pcap": "HPPrinter_705a0fe49bc0.pcap",
+   "frames": 1629171,
+   "mac_share": 1.0,
+   "t_first": 1475244023.945979,
+   "t_last": 1492091989.755073,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 33,
+    "echo": 4,
+    "ports": 5
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     796443
+    ],
+    [
+     "33330000000c",
+     156644
+    ],
+    [
+     "742f68816942",
+     100236
+    ],
+    [
+     "333300010003",
+     87069
+    ],
+    [
+     "3333ffe49bc0",
+     87054
+    ]
+   ],
+   "episodes": [
+    {
+     "src": "149.171.37.113",
+     "first_min": 24792779,
+     "last_min": 24792803,
+     "t0": 1487566140,
+     "t1": 1487568840,
+     "n_flagged_minutes": 25,
+     "max_syn": 10505,
+     "max_echo": 0,
+     "max_ports": 1
+    }
+   ],
+   "excluded": 455489,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 42,
+    "max_echo_reply_src_min": 2,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 42,
+    "max_echo_reply_src_min": 2,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "8": {
+   "name": "LiFXBulb",
+   "pcap": "LiFXBulb_d073d5018308.pcap",
+   "frames": 1368191,
+   "mac_share": 1.0,
+   "t_first": 1475244018.223989,
+   "t_last": 1492091985.810761,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 10,
+    "echo": 0,
+    "ports": 1
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     1076109
+    ],
+    [
+     "0821ef3bfce3",
+     199335
+    ],
+    [
+     "ffffffffffff",
+     80497
+    ],
+    [
+     "14cc205133e9",
+     12126
+    ],
+    [
+     "3333ff018308",
+     66
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 217,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 217,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "9": {
+   "name": "NestDropCam",
+   "pcap": "NestDropCam_308cfb2fe4b2.pcap",
+   "frames": 23497598,
+   "mac_share": 1.0,
+   "t_first": 1475244003.344739,
+   "t_last": 1492092000.418068,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 5,
+    "echo": 0,
+    "ports": 2
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     23475234
+    ],
+    [
+     "14cc205133e9",
+     21262
+    ],
+    [
+     "0821ef3bfce3",
+     511
+    ],
+    [
+     "ffffffffffff",
+     471
+    ],
+    [
+     "b4cef6a7a3c2",
+     78
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 26,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 8,
+    "public_via_share": 3.404603313070553e-07
+   },
+   "guards_kept": {
+    "max_udp_src_min": 26,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 8,
+    "public_via_share": 3.404603313070553e-07
+   }
+  },
+  "10": {
+   "name": "NestProtect",
+   "pcap": "NestProtectSmokeAlarm_18b43025bee4.pcap",
+   "frames": 702949,
+   "mac_share": 1.0,
+   "t_first": 1475255580.755502,
+   "t_last": 1492068939.155403,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 0,
+    "echo": 1,
+    "ports": 0
+   },
+   "top_peers": [
+    [
+     "24fd52f04c23",
+     667376
+    ],
+    [
+     "14cc205133ea",
+     31642
+    ],
+    [
+     "ffffffffffff",
+     2642
+    ],
+    [
+     "3333ff25bee4",
+     560
+    ],
+    [
+     "14cc205133e9",
+     349
+    ]
+   ],
+   "episodes": [
+    {
+     "src": "192.168.1.211",
+     "first_min": 24807089,
+     "last_min": 24807096,
+     "t0": 1488424740,
+     "t1": 1488426420,
+     "n_flagged_minutes": 3,
+     "max_syn": 0,
+     "max_echo": 140511,
+     "max_ports": 0
+    }
+   ],
+   "excluded": 668837,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 128522,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 8,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "11": {
+   "name": "NetatmoWeatherStation",
+   "pcap": "NetatmoWeatherStation_70ee5003b8ac.pcap",
+   "frames": 1542257,
+   "mac_share": 1.0,
+   "t_first": 1475244107.448513,
+   "t_last": 1492091478.27242,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 6,
+    "echo": 2,
+    "ports": 1
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     997063
+    ],
+    [
+     "ffffffffffff",
+     402458
+    ],
+    [
+     "14cc205133e9",
+     142699
+    ],
+    [
+     "0821ef3bfce3",
+     24
+    ],
+    [
+     "28cfe916fc35",
+     12
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 15,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 15,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "12": {
+   "name": "NetatmoWelcome",
+   "pcap": "NetatmoWelcome_70ee50183443.pcap",
+   "frames": 4967010,
+   "mac_share": 1.0,
+   "t_first": 1475244001.919554,
+   "t_last": 1490533198.005374,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 12,
+    "echo": 1,
+    "ports": 2
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     4501764
+    ],
+    [
+     "0821ef3bfce3",
+     216372
+    ],
+    [
+     "3333ff183443",
+     77090
+    ],
+    [
+     "14cc205133e9",
+     16513
+    ],
+    [
+     "3333ff7dd409",
+     4814
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 1424,
+    "max_echo_reply_src_min": 10,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 6,
+    "public_via_share": 1.2079701872957776e-06
+   },
+   "guards_kept": {
+    "max_udp_src_min": 1424,
+    "max_echo_reply_src_min": 10,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 6,
+    "public_via_share": 1.2079701872957776e-06
+   }
+  },
+  "13": {
+   "name": "PhilipsHue",
+   "pcap": "PhilipsHue_0017882b9a25.pcap",
+   "frames": 3975530,
+   "mac_share": 1.0,
+   "t_first": 1479128412.239981,
+   "t_last": 1492091998.776614,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 123,
+    "echo": 1,
+    "ports": 1
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     1331396
+    ],
+    [
+     "f4f5d8d4eb12",
+     1282778
+    ],
+    [
+     "01005e7ffffa",
+     690173
+    ],
+    [
+     "ec1a59832811",
+     405952
+    ],
+    [
+     "ffffffffffff",
+     172524
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 71,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 1,
+    "public_via_share": 2.5153878853888663e-07
+   },
+   "guards_kept": {
+    "max_udp_src_min": 71,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 1,
+    "public_via_share": 2.5153878853888663e-07
+   }
+  },
+  "14": {
+   "name": "PixStarPhotoFrame",
+   "pcap": "PixStarPhotoFrame_e076d033bb85.pcap",
+   "frames": 83832,
+   "mac_share": 1.0,
+   "t_first": 1475244549.122095,
+   "t_last": 1491466548.006288,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 12,
+    "echo": 1,
+    "ports": 2
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     62280
+    ],
+    [
+     "ffffffffffff",
+     7899
+    ],
+    [
+     "14cc205133e9",
+     6208
+    ],
+    [
+     "3333ff33bb85",
+     5022
+    ],
+    [
+     "00166cab6b88",
+     1683
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 37,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 37,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "15": {
+   "name": "RingDoorBell",
+   "pcap": "RingDoorBell_884aea31669d.pcap",
+   "frames": 39107,
+   "mac_share": 1.0,
+   "t_first": 1488865052.419393,
+   "t_last": 1492090730.775409,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 0,
+    "echo": 1,
+    "ports": 0
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     37085
+    ],
+    [
+     "ffffffffffff",
+     1025
+    ],
+    [
+     "14cc205133e9",
+     997
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 2221,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 2221,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "16": {
+   "name": "SamsungCamera",
+   "pcap": "SamsungCamera_00166cab6b88.pcap",
+   "frames": 5880402,
+   "mac_share": 1.0,
+   "t_first": 1475244007.766655,
+   "t_last": 1492092000.148052,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 15,
+    "echo": 1,
+    "ports": 4
+   },
+   "top_peers": [
+    [
+     "01005e7ffffa",
+     2093734
+    ],
+    [
+     "14cc205133ea",
+     1616846
+    ],
+    [
+     "33330000000c",
+     908039
+    ],
+    [
+     "ec1a59832811",
+     646378
+    ],
+    [
+     "f4f5d8d4eb12",
+     257854
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 38,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 1,
+    "public_via_share": 1.7005640090592447e-07
+   },
+   "guards_kept": {
+    "max_udp_src_min": 38,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 1,
+    "public_via_share": 1.7005640090592447e-07
+   }
+  },
+  "17": {
+   "name": "SamsungSmartThings",
+   "pcap": "SamsungSmartThings_d052a800675e.pcap",
+   "frames": 3324934,
+   "mac_share": 1.0,
+   "t_first": 1475244010.275045,
+   "t_last": 1492091994.943522,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 4,
+    "echo": 1,
+    "ports": 2
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     3263504
+    ],
+    [
+     "ffffffffffff",
+     36710
+    ],
+    [
+     "01005e7ffffa",
+     24319
+    ],
+    [
+     "000000000000",
+     361
+    ],
+    [
+     "28cfe916fc35",
+     25
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 18,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 362,
+    "public_via_share": 0.0001088743415658777
+   },
+   "guards_kept": {
+    "max_udp_src_min": 18,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 362,
+    "public_via_share": 0.0001088743415658777
+   }
+  },
+  "18": {
+   "name": "TPLinkCamera",
+   "pcap": "TPLinkCamera_f4f26D9351f1.pcap",
+   "frames": 435198,
+   "mac_share": 1.0,
+   "t_first": 1475244016.569918,
+   "t_last": 1492091987.397161,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 17,
+    "echo": 1,
+    "ports": 3
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     400237
+    ],
+    [
+     "01005e000001",
+     26762
+    ],
+    [
+     "14cc205133e9",
+     5641
+    ],
+    [
+     "28cfe916fc35",
+     960
+    ],
+    [
+     "acbc32d46f2f",
+     541
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 20,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 20,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "19": {
+   "name": "TPLinkSmartPlug",
+   "pcap": "TPLinkSmartPlug_50c7bf005639.pcap",
+   "frames": 79773,
+   "mac_share": 1.0,
+   "t_first": 1475244002.367889,
+   "t_last": 1488871510.257965,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 33,
+    "echo": 1,
+    "ports": 1
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     74736
+    ],
+    [
+     "14cc205133e9",
+     3997
+    ],
+    [
+     "0821ef3bfce3",
+     939
+    ],
+    [
+     "742f68816942",
+     64
+    ],
+    [
+     "ffffffffffff",
+     31
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 6,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 6,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "20": {
+   "name": "TribySpeaker",
+   "pcap": "TribySpeaker_18B79E022044.pcap",
+   "frames": 943513,
+   "mac_share": 1.0,
+   "t_first": 1475244019.441052,
+   "t_last": 1491573526.920921,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 10,
+    "echo": 1,
+    "ports": 1
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     920459
+    ],
+    [
+     "14cc205133e9",
+     22024
+    ],
+    [
+     "01005e0000fb",
+     564
+    ],
+    [
+     "0821ef3bfce3",
+     290
+    ],
+    [
+     "ffffffffffff",
+     91
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 39,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 2,
+    "public_via_share": 2.1197376188775355e-06
+   },
+   "guards_kept": {
+    "max_udp_src_min": 39,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 2,
+    "public_via_share": 2.1197376188775355e-06
+   }
+  },
+  "21": {
+   "name": "WithingsBabyMonitor",
+   "pcap": "WithingsBabyMonitor_0024e41118a8.pcapng",
+   "frames": 685844,
+   "mac_share": 1.0,
+   "t_first": 1474552804.580114,
+   "t_last": 1475813127.819139,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 0,
+    "echo": 0,
+    "ports": 0
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     685814
+    ],
+    [
+     "01005e0000fb",
+     27
+    ],
+    [
+     "ffffffffffff",
+     3
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 12,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 12,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "22": {
+   "name": "WithingsSleepSensor",
+   "pcap": "WithingsSleepSensor_0024e42028c6.pcap",
+   "frames": 2097512,
+   "mac_share": 1.0,
+   "t_first": 1475244005.839137,
+   "t_last": 1490360410.210844,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 26,
+    "echo": 2,
+    "ports": 2
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     2085702
+    ],
+    [
+     "14cc205133e9",
+     10619
+    ],
+    [
+     "b4cef6a7a3c2",
+     511
+    ],
+    [
+     "acbc32d46f2f",
+     267
+    ],
+    [
+     "01005e0000fb",
+     234
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 15,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 11,
+    "public_via_share": 5.244308495016953e-06
+   },
+   "guards_kept": {
+    "max_udp_src_min": 15,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 11,
+    "public_via_share": 5.244308495016953e-06
+   }
+  },
+  "23": {
+   "name": "WithingsSmartScale",
+   "pcap": "WithingsSmartScale_0024e41b6f96.pcap",
+   "frames": 46605,
+   "mac_share": 1.0,
+   "t_first": 1475246298.276351,
+   "t_last": 1492051237.108761,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 0,
+    "echo": 1,
+    "ports": 0
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     43410
+    ],
+    [
+     "ffffffffffff",
+     2371
+    ],
+    [
+     "14cc205133e9",
+     824
+    ]
+   ],
+   "episodes": [],
+   "excluded": 0,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 5,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 5,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  },
+  "24": {
+   "name": "iHome",
+   "pcap": "iHome_74c63b29d71d.pcap",
+   "frames": 1635400,
+   "mac_share": 1.0,
+   "t_first": 1475244049.521309,
+   "t_last": 1487911890.854779,
+   "truncated_tail": false,
+   "max_unflagged": {
+    "syn": 8,
+    "echo": 1,
+    "ports": 2
+   },
+   "top_peers": [
+    [
+     "14cc205133ea",
+     1627346
+    ],
+    [
+     "14cc205133e9",
+     3162
+    ],
+    [
+     "742f68816942",
+     2286
+    ],
+    [
+     "0821ef3bfce3",
+     1443
+    ],
+    [
+     "3333000000fb",
+     362
+    ]
+   ],
+   "episodes": [
+    {
+     "src": "192.168.1.167",
+     "first_min": 24735139,
+     "last_min": 24735140,
+     "t0": 1484107740,
+     "t1": 1484109060,
+     "n_flagged_minutes": 2,
+     "max_syn": 563,
+     "max_echo": 13,
+     "max_ports": 534
+    }
+   ],
+   "excluded": 2286,
+   "flagged_after_exclusion": [],
+   "guards_all_frames": {
+    "max_udp_src_min": 12,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   },
+   "guards_kept": {
+    "max_udp_src_min": 12,
+    "max_echo_reply_src_min": 0,
+    "gw_claims_by_other": 0,
+    "public_via_non_gateway": 0,
+    "public_via_share": 0.0
+   }
+  }
+ },
+ "flagged": {
+  "BelkinWemoSwitch": [
+   "192.168.1.225"
+  ],
+  "HPPrinter": [
+   "149.171.37.113"
+  ],
+  "NestProtect": [
+   "192.168.1.211"
+  ],
+  "iHome": [
+   "192.168.1.167"
+  ]
+ },
+ "spoof_flagged": {
+  "BelkinCamera": [
+   "24:fd:52:f0:4c:23"
+  ]
+ },
+ "truncated_at": {
+  "BelkinCamera": 1489634992.821056
+ },
+ "gateway_derived": {
+  "mac": "14:cc:20:51:33:ea",
+  "ip": "192.168.1.1"
+ },
+ "partner_shares": {
+  "AmazonEcho": {
+   "BelkinCamera": 0.00111,
+   "PhilipsHue": 0.01013
+  },
+  "AugustDoorBell": {},
+  "AwairAirQuality": {},
+  "BelkinCamera": {
+   "AmazonEcho": 0.00825,
+   "BelkinWemoMotionSensor": 0.32094,
+   "BelkinWemoSwitch": 0.04318,
+   "PhilipsHue": 0.01236,
+   "SamsungCamera": 0.09867
+  },
+  "BelkinWemoMotionSensor": {
+   "BelkinCamera": 0.02337,
+   "BelkinWemoSwitch": 0.455,
+   "PhilipsHue": 0.06854,
+   "PixStarPhotoFrame": 6e-05,
+   "SamsungCamera": 0.10578
+  },
+  "BelkinWemoSwitch": {
+   "BelkinCamera": 0.0067,
+   "BelkinWemoMotionSensor": 0.64553,
+   "PixStarPhotoFrame": 0.00014,
+   "SamsungCamera": 6e-05
+  },
+  "CanaryCamera": {},
+  "HPPrinter": {
+   "SamsungCamera": 2e-05
+  },
+  "LiFXBulb": {},
+  "NestDropCam": {},
+  "NestProtect": {},
+  "NetatmoWeatherStation": {},
+  "NetatmoWelcome": {},
+  "PhilipsHue": {
+   "AmazonEcho": 0.01202,
+   "BelkinCamera": 0.00206,
+   "BelkinWemoMotionSensor": 0.10211,
+   "SamsungCamera": 1e-05
+  },
+  "PixStarPhotoFrame": {
+   "SamsungCamera": 0.02008
+  },
+  "RingDoorBell": {},
+  "SamsungCamera": {
+   "BelkinCamera": 0.01113,
+   "BelkinWemoMotionSensor": 0.10992,
+   "BelkinWemoSwitch": 5e-05,
+   "HPPrinter": 0.0,
+   "PhilipsHue": 1e-05,
+   "PixStarPhotoFrame": 0.00059,
+   "TPLinkCamera": 0.0
+  },
+  "SamsungSmartThings": {},
+  "TPLinkCamera": {
+   "SamsungCamera": 2e-05
+  },
+  "TPLinkSmartPlug": {},
+  "TribySpeaker": {},
+  "WithingsBabyMonitor": {},
+  "WithingsSleepSensor": {},
+  "WithingsSmartScale": {},
+  "iHome": {}
+ },
+ "clusters": [
+  [
+   "BelkinCamera",
+   "BelkinWemoMotionSensor",
+   "BelkinWemoSwitch",
+   "PhilipsHue",
+   "SamsungCamera"
+  ]
+ ],
+ "episodes_sha256": "f153101309ef02553a2655f2cb342073c159281cfce39604282d5e27b3da6acd",
+ "seconds": 230.1
+}

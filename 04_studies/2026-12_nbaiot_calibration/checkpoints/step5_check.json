@@ -1,0 +1,11 @@
+{
+ "passed": true,
+ "failures": [],
+ "known_answer_N1000_a0.01": 0.010034,
+ "known_answer_N5000_a0.01": 0.010004,
+ "known_answer_N1000_a0.001": 0.000988,
+ "known_answer_N5000_a0.001": 0.000997,
+ "ineligible_draws": 8000,
+ "units_checked_draws": 320000,
+ "decision": "supports"
+}

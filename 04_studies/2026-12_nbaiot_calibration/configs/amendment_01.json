@@ -1,0 +1,56 @@
+{
+ "document": "amendments/amendment_01_2026-12-14.md",
+ "date": "2026-12-14",
+ "s1_partitions_file": "configs/s1_partitions_v2.json",
+ "drop_rows_file": "configs/benign_drop_rows.json",
+ "primary_feature_set": "F100",
+ "max_epochs": 400,
+ "patience": 10,
+ "convergence_file_primary": "results/step3b_convergence_F100.json",
+ "c2_gate": {
+  "min_auc": 0.9,
+  "min_devices": 9,
+  "note": "user-approved deviation 2026-12-14; original gate AUC>=0.99 on >=7/9 failed (timestamp shortcut removed)"
+ },
+ "dedup_T_sensitivity": true,
+ "variants": {
+  "F100": {
+   "fset": "F100",
+   "max_epochs": 400,
+   "patience": 10,
+   "models": [
+    "AE",
+    "IF"
+   ],
+   "scenarios": [
+    "S1",
+    "S2"
+   ],
+   "role": "primary"
+  },
+  "F115": {
+   "fset": "F115",
+   "max_epochs": 400,
+   "patience": 10,
+   "models": [
+    "AE"
+   ],
+   "scenarios": [
+    "S1"
+   ],
+   "role": "secondary: original features"
+  },
+  "F100_E30": {
+   "fset": "F100",
+   "max_epochs": 30,
+   "patience": 3,
+   "models": [
+    "AE"
+   ],
+   "scenarios": [
+    "S1"
+   ],
+   "role": "sensitivity: original training rule"
+  }
+ }
+}

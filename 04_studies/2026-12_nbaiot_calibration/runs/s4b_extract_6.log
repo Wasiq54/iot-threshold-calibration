@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "<workspace>/04_studies/2026-12_nbaiot_calibration/src/s4b_extract_unsw.py", line 101, in <module>
+    main()
+  File "<workspace>/04_studies/2026-12_nbaiot_calibration/src/s4b_extract_unsw.py", line 61, in main
+    for _, _, f in frames(a.pcap):
+  File "<workspace>/04_studies/2026-12_nbaiot_calibration/src/s4b_extract_unsw.py", line 31, in frames
+    for ts, buf in rdr:
+  File "<workspace>/.venv/lib/python3.12/site-packages/dpkt/pcapng.py", line 695, in __iter__
+    epb = EnhancedPacketBlockLE(buf) if self.__le else EnhancedPacketBlock(buf)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>/.venv/lib/python3.12/site-packages/dpkt/dpkt.py", line 160, in __init__
+    self.unpack(args[0])
+  File "<workspace>/.venv/lib/python3.12/site-packages/dpkt/pcapng.py", line 317, in unpack
+    raise dpkt.NeedData
+dpkt.dpkt.NeedData
+pass 1: 6131096 parsed, 0 skipped, s = 31 (127 s)
+pass 2: 1000000/6131096 packets (317 s)
+pass 2: 2000000/6131096 packets (504 s)
+pass 2: 3000000/6131096 packets (693 s)
+pass 2: 4000000/6131096 packets (873 s)
+pass 2: 5000000/6131096 packets (1050 s)
+pass 2: 6000000/6131096 packets (1225 s)
+done: 197778 rows, 1250.7 s

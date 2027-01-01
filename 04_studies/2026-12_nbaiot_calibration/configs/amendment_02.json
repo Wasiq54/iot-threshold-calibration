@@ -1,0 +1,228 @@
+{
+ "document": "amendments/amendment_02_2026-12-15.md",
+ "date": "2026-12-15",
+ "dataset": "UNSW-IoTraffic (Dryad doi:10.5061/dryad.w0vt4b94b, CC0)",
+ "pcaps_zip_sha256": "feb647d4ed05e122309bbec68bba9715fd8bc761940d160283c763fd2e610e68",
+ "summary_csv_sha256": "34455dadf9aaada1110ca130082cec643430a6d456f1b7ce1303cd3da6f53e95",
+ "min_packets": 20000,
+ "devices": [
+  {
+   "index": 0,
+   "name": "AmazonEcho",
+   "mac": "44:65:0d:56:cc:d3",
+   "summary_packets": 4667000
+  },
+  {
+   "index": 1,
+   "name": "AugustDoorBell",
+   "mac": "e0:76:d0:3f:00:ae",
+   "summary_packets": 20041000
+  },
+  {
+   "index": 2,
+   "name": "AwairAirQuality",
+   "mac": "70:88:6b:10:0f:c6",
+   "summary_packets": 906000
+  },
+  {
+   "index": 3,
+   "name": "BelkinCamera",
+   "mac": "b4:75:0e:ec:e5:a9",
+   "summary_packets": 663000
+  },
+  {
+   "index": 4,
+   "name": "BelkinWemoMotionSensor",
+   "mac": "ec:1a:59:83:28:11",
+   "summary_packets": 5921000
+  },
+  {
+   "index": 5,
+   "name": "BelkinWemoSwitch",
+   "mac": "ec:1a:59:79:f4:89",
+   "summary_packets": 4274000
+  },
+  {
+   "index": 6,
+   "name": "CanaryCamera",
+   "mac": "7c:70:bc:5d:5e:dc",
+   "summary_packets": 6131000
+  },
+  {
+   "index": 7,
+   "name": "HPPrinter",
+   "mac": "70:5a:0f:e4:9b:c0",
+   "summary_packets": 1629000
+  },
+  {
+   "index": 8,
+   "name": "LiFXBulb",
+   "mac": "d0:73:d5:01:83:08",
+   "summary_packets": 1368000
+  },
+  {
+   "index": 9,
+   "name": "NestDropCam",
+   "mac": "30:8c:fb:2f:e4:b2",
+   "summary_packets": 23498000
+  },
+  {
+   "index": 10,
+   "name": "NestProtect",
+   "mac": "18:b4:30:25:be:e4",
+   "summary_packets": 703000
+  },
+  {
+   "index": 11,
+   "name": "NetatmoWeatherStation",
+   "mac": "70:ee:50:03:b8:ac",
+   "summary_packets": 1542000
+  },
+  {
+   "index": 12,
+   "name": "NetatmoWelcome",
+   "mac": "70:ee:50:18:34:43",
+   "summary_packets": 4967000
+  },
+  {
+   "index": 13,
+   "name": "PhilipsHue",
+   "mac": "00:17:88:2b:9a:25",
+   "summary_packets": 3976000
+  },
+  {
+   "index": 14,
+   "name": "PixStarPhotoFrame",
+   "mac": "e0:76:d0:33:bb:85",
+   "summary_packets": 84000
+  },
+  {
+   "index": 15,
+   "name": "RingDoorBell",
+   "mac": "88:4a:ea:31:66:9d",
+   "summary_packets": 39000
+  },
+  {
+   "index": 16,
+   "name": "SamsungCamera",
+   "mac": "00:16:6c:ab:6b:88",
+   "summary_packets": 5880000
+  },
+  {
+   "index": 17,
+   "name": "SamsungSmartThings",
+   "mac": "d0:52:a8:00:67:5e",
+   "summary_packets": 3325000
+  },
+  {
+   "index": 18,
+   "name": "TPLinkCamera",
+   "mac": "f4:f2:6d:93:51:f1",
+   "summary_packets": 435000
+  },
+  {
+   "index": 19,
+   "name": "TPLinkSmartPlug",
+   "mac": "50:c7:bf:00:56:39",
+   "summary_packets": 80000
+  },
+  {
+   "index": 20,
+   "name": "TribySpeaker",
+   "mac": "18:b7:9e:02:20:44",
+   "summary_packets": 686000
+  },
+  {
+   "index": 21,
+   "name": "WithingsBabyMonitor",
+   "mac": "00:24:e4:11:18:a8",
+   "summary_packets": 944000
+  },
+  {
+   "index": 22,
+   "name": "WithingsSleepSensor",
+   "mac": "00:24:e4:20:28:c6",
+   "summary_packets": 2098000
+  },
+  {
+   "index": 23,
+   "name": "WithingsSmartScale",
+   "mac": "00:24:e4:1b:6f:96",
+   "summary_packets": 47000
+  },
+  {
+   "index": 24,
+   "name": "iHome",
+   "mac": "74:c6:3b:29:d7:1d",
+   "summary_packets": 1635000
+  }
+ ],
+ "excluded": [
+  {
+   "name": "BlipCareBPMeter",
+   "summary_packets": 1000,
+   "reason": "< 20000 packets"
+  },
+  {
+   "name": "HelloBarbie",
+   "summary_packets": 5000,
+   "reason": "< 20000 packets"
+  }
+ ],
+ "max_rows_per_device": 200000,
+ "thinning": "keep j if j % ceil(n/M) == 0 (j 0-based over parsed packets)",
+ "primary_feature_set": "F100",
+ "sensitivity_feature_set": {
+  "F65": "F100 without HpHp_* columns",
+  "partitions": 5
+ },
+ "partitions": {
+  "R": 20,
+  "train": 4,
+  "calib": 4,
+  "seed": "numpy.default_rng((2, index))",
+  "without_replacement": true
+ },
+ "model": {
+  "type": "AE",
+  "fset": "F100",
+  "max_epochs": 400,
+  "patience": 10
+ },
+ "arms": "as step5_plan.md; k in {1,2,4}; T n_t in {100,300,1000}; SCEN code 3",
+ "decision": {
+  "primary": "A4 vs C4, AE, F100, R1, N=1000, alpha=0.01",
+  "replicates": "p<0.05 and D_d<0 on >=17/25",
+  "not_replicate": "D_d<0 on <=12/25",
+  "else": "inconclusive",
+  "ties": "not lower"
+ },
+ "brands": {
+  "Belkin": [
+   "BelkinCamera",
+   "BelkinWemoMotionSensor",
+   "BelkinWemoSwitch"
+  ],
+  "Withings": [
+   "WithingsBabyMonitor",
+   "WithingsSleepSensor",
+   "WithingsSmartScale"
+  ],
+  "Netatmo": [
+   "NetatmoWeatherStation",
+   "NetatmoWelcome"
+  ],
+  "Nest": [
+   "NestDropCam",
+   "NestProtect"
+  ],
+  "Samsung": [
+   "SamsungCamera",
+   "SamsungSmartThings"
+  ],
+  "TPLink": [
+   "TPLinkCamera",
+   "TPLinkSmartPlug"
+  ]
+ }
+}

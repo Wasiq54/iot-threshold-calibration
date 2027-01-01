@@ -1,0 +1,140 @@
+{
+ "rule": {
+  "unit": "(device, source IPv4 address) for frames sent to the device",
+  "flagged_minute": "UTC clock minute floor(ts/60) with >= syn_per_min TCP SYN (SYN set, ACK clear) or >= echo_per_min ICMP echo requests from the source, or SYNs to >= distinct_syn_ports_per_min distinct device TCP ports",
+  "syn_per_min": 300,
+  "echo_per_min": 300,
+  "distinct_syn_ports_per_min": 100,
+  "join_gap_s": 3600,
+  "margin_s": 600,
+  "window": "[first flagged minute start - margin_s, last flagged minute start + 60 + margin_s)",
+  "removed": "inside the window: IPv4 frames with source or destination address = the source; ARP frames with sender or target protocol address = the source",
+  "applied_to": "all 25 devices; flagged frames are skipped by the extractor (v3), never rewritten to a new pcap"
+ },
+ "spoof_rule": {
+  "spoofer": "a MAC other than the gateway MAC that sends an ARP frame (sender hardware address = MAC) claiming the gateway IP (sender protocol address), in a device's capture",
+  "join_gap_s": 3600,
+  "margin_s": 600,
+  "window": "spoofed claims of one MAC in one capture joined when gaps <= join_gap_s; window = [first claim - margin_s, max(last claim, last public-IP frame via the spoofer at most join_gap_s after the last claim) + margin_s)",
+  "removed": "inside the window: every frame with the spoofer's MAC as Ethernet source or destination",
+  "applied_to": "all 25 devices; extractor v3 skips the frames (episodes of kind arp_spoof with a mac field)"
+ },
+ "spoof_window_rule": {
+  "session_gap_s": 600,
+  "margin_s": 600,
+  "join_gap_s": 3600,
+  "window": "claims of one non-gateway MAC joined when gaps <= join_gap_s; extended over the MAC's frames while consecutive frames are <= session_gap_s apart (the session); widened by margin_s on each side"
+ },
+ "truncation_rule": {
+  "applies_to": "every device with at least one arp_spoof episode (amendment 05 rule with the deviation S4b-03 window)",
+  "cut": "t0 of the device's earliest arp_spoof episode (the window start)",
+  "removed": "every frame with timestamp >= cut (the capture is truncated); features of earlier frames are unchanged",
+  "episode": {
+   "kind": "truncate",
+   "t0": "cut"
+  },
+  "reason": "a man-in-the-middle intercepts the device's own sessions and changes its later behaviour; frame-level removal cannot remove that aftermath"
+ },
+ "gateway": {
+  "mac": "14:cc:20:51:33:ea",
+  "ip": "192.168.1.1",
+  "derivation": "MAC carrying the most public-IP frames over all 25 captures, and the IP it claims most in ARP"
+ },
+ "amendments": [
+  "amendments/amendment_04_2026-12-15.md",
+  "amendments/amendment_05_2026-12-15.md",
+  "amendments/amendment_06_2026-12-15.md"
+ ],
+ "devices": {
+  "0": [],
+  "1": [],
+  "2": [],
+  "3": [
+   {
+    "kind": "arp_spoof",
+    "mac": "24:fd:52:f0:4c:23",
+    "t0": 1489634992.821056,
+    "t1": 1489638245.937309,
+    "n_claims": 65,
+    "n_public_via": 1106,
+    "session": [
+     1489635592.821056,
+     1489637645.937309
+    ]
+   },
+   {
+    "kind": "truncate",
+    "t0": 1489634992.821056
+   }
+  ],
+  "4": [],
+  "5": [
+   {
+    "src": "192.168.1.225",
+    "first_min": 24837425,
+    "last_min": 24837425,
+    "t0": 1490244900,
+    "t1": 1490246160,
+    "n_flagged_minutes": 1,
+    "max_syn": 2034,
+    "max_echo": 0,
+    "max_ports": 4
+   }
+  ],
+  "6": [],
+  "7": [
+   {
+    "src": "149.171.37.113",
+    "first_min": 24792779,
+    "last_min": 24792803,
+    "t0": 1487566140,
+    "t1": 1487568840,
+    "n_flagged_minutes": 25,
+    "max_syn": 10505,
+    "max_echo": 0,
+    "max_ports": 1
+   }
+  ],
+  "8": [],
+  "9": [],
+  "10": [
+   {
+    "src": "192.168.1.211",
+    "first_min": 24807089,
+    "last_min": 24807096,
+    "t0": 1488424740,
+    "t1": 1488426420,
+    "n_flagged_minutes": 3,
+    "max_syn": 0,
+    "max_echo": 140511,
+    "max_ports": 0
+   }
+  ],
+  "11": [],
+  "12": [],
+  "13": [],
+  "14": [],
+  "15": [],
+  "16": [],
+  "17": [],
+  "18": [],
+  "19": [],
+  "20": [],
+  "21": [],
+  "22": [],
+  "23": [],
+  "24": [
+   {
+    "src": "192.168.1.167",
+    "first_min": 24735139,
+    "last_min": 24735140,
+    "t0": 1484107740,
+    "t1": 1484109060,
+    "n_flagged_minutes": 2,
+    "max_syn": 563,
+    "max_echo": 13,
+    "max_ports": 534
+   }
+  ]
+ }
+}

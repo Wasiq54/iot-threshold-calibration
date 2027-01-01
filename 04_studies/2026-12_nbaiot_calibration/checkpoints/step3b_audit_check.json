@@ -1,0 +1,22 @@
+{
+ "passed": true,
+ "failures": [],
+ "notes": [
+  "D1 original non-zero -> rows removed by Amendment 01",
+  "D2 F100 conflicts {'1': 3, '2': 0, '3': 0, '4': 0, '5': 0, '6': 1, '7': 0, '8': 1, '9': 0} (flag >0.1%: [])",
+  "C2 original gate (>=0.99 on >=7/9) failed: 3/9; deviation approved by the user 2026-12-14"
+ ],
+ "E_star": 400,
+ "P_star": 10,
+ "C2_auc_F100": {
+  "1": 0.99949,
+  "2": 0.98167,
+  "3": 0.98595,
+  "4": 0.98942,
+  "5": 0.98967,
+  "6": 0.93645,
+  "7": 0.96546,
+  "8": 0.99555,
+  "9": 0.99836
+ }
+}

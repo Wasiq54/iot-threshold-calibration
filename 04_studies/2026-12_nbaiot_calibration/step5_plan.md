@@ -1,0 +1,58 @@
+# Step 5 plan: sweep and pre-registered decision (written 2026-12-14, while Step 4 runs and before any outcome)
+
+This file implements protocol v2 §§5–7 together with Amendment 01. It only makes definitions exact where the protocol leaves them open. Code: `src/sweep_lib.py` (unit-tested by `tests/test_s5.py`), `src/step5_sweep.py`, `src/step5_decision.py`, and the independent check `src/step5_independent.py`.
+
+## Definitions
+- **Scores:** `data/scores/<variant>/<MODEL>_<scenario>_<key>.npz`.
+  - An S1 fold (d, r, T, C) uses model `T`. An S2 fold uses model `d<d>`.
+- **Row roles:** all on Amendment-01 cleaned rows of device d, with n = cleaned count.
+  - reserve = [0, ⌊0.3n⌋)
+  - evaluation = [⌊0.3n⌋, n)
+  - S1 calibration pool of device c = all of c's cleaned rows
+  - S2 pool of c = [⌊0.7n_c⌋, n_c)
+- **R1 (conformal):** τ = the k-th smallest calibration score with k = ⌈(n+1)(1−α)⌉. If k > n, then τ = +∞. A row alarms if its score > τ.
+- **R2:** τ = max over units u of the ⌈n_u(1−α)⌉-th smallest score of unit u (empirical quantile, inverse-CDF).
+- **Oracle:** τ\*_d = the ⌈n_e(1−α)⌉-th smallest evaluation score of d.
+- **Outcomes:**
+  - FPR = share of d's evaluation rows with score > τ.
+  - recall_f = share of d's recall rows of family f with score > τ.
+- **Recall for the decision rule (macro):**
+  - recall = mean over the families present on d (devices 3 and 7 have Gafgyt only)
+  - regret = recall(τ\*_d) − recall(τ), in percentage points
+- **Arms** (units are contiguous runs with a uniform random start):
+  - **k = 1 baseline:** 1 device chosen uniformly from the calibration devices; 1 run of N rows.
+  - **A_k:** k distinct devices chosen uniformly; 1 run of N/k rows each. For k = 1 this is the baseline, so it is not drawn twice.
+  - **C_k:** 1 device chosen uniformly; its pool is cut into k equal consecutive parts (part j = [⌊j·L/k⌋, ⌊(j+1)·L/k⌋)); 1 run of N/k rows inside each part.
+  - **T_nt:** 1 run of n_t ∈ {100, 300, 1000} rows inside d's reserve.
+- **Eligibility:** a draw is made only if every unit fits. Ineligible cells are reported as missing.
+- **Grid:**
+  - scenario S1 (k ∈ {1, 2, 4}) and S2 (k ∈ {1, 2, 4, 8})
+  - settings (N, α) ∈ {(1000, 0.01) primary, (5000, 0.01), (1000, 0.001), (5000, 0.001)}
+  - rules R1 and R2 (R2 only for k ≥ 2; at k = 1 it equals the empirical quantile)
+  - models AE and IF (F100); AE only for the F115 and F100_E30 variants
+- **Draws:**
+  - S1: 25 per (d, r, arm, k, setting) = 500 per (d, arm, k, setting).
+  - S2: 500 per (d, arm, k, setting).
+  - T in S1: 25 per partition with the partition's model.
+- **Seeds:** numpy `default_rng((SCEN, d, r, ARM, k, N, A1000, draw block))` with fixed integer codes:
+  - S1 = 1, S2 = 2
+  - baseline = 0, A = 1, C = 2, T = 3
+  - α·1000 rounded
+  - Draws do not depend on the model or the rule, so all comparisons are paired (common random numbers).
+- **Primary decision (protocol §7):** S1, AE, F100, R1, N = 1000, α = 0.01, k = 4.
+  - For each device: D_d = mean|FPR − α| over A₄ draws − the same over C₄ draws (500 each).
+  - Test: Wilcoxon signed-rank one-sided (H1: D_d < 0; scipy, exact when n = 9 and there are no zeros/ties).
+  - Effect: median D_d with a 95% percentile bootstrap CI over devices (10,000 resamples, seed 13).
+  - Sign count: D_d < 0; ties count as not lower.
+  - Regret condition: median over devices of (mean regret A₄ − mean regret C₄) ≤ 2 pp.
+  - Outcome: Supports / Against / Inconclusive, applied mechanically to `results/decision.json`.
+- **Sensitivities:**
+  - **dedup-T:** arm T's FPR recomputed on evaluation rows whose exact F100 vector is not in d's reserve.
+  - **Unique-row recall:** first occurrence of each exact vector within each recall family subset.
+- **Exit checks:**
+  - known-answer synthetic test (i.i.d. scores: mean R1 FPR within [α − 1/(n+1), α] ± 3 MC s.e.)
+  - draw counts and arm composition re-verified from stored units
+  - finite outcomes
+  - the decision applied mechanically
+  - an independent minimal re-implementation (`step5_independent.py`, no import of `sweep_lib`) recomputes the primary D_d from the stored units and scores, matching to 1e-12
+  - a reviewer agent's review

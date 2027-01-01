@@ -1,0 +1,25 @@
+{
+ "document": "amendments/amendment_05_2026-12-15.md",
+ "date": "2026-12-15",
+ "reason": "S4b review round 2: ARP-spoofing MITM on BelkinCamera not covered by the amendment-04 rule; F90 shared rows; pinning; limitations (checkpoints/step4b_review_round2.md)",
+ "gateway": {"mac": "14:cc:20:51:33:ea", "ip": "192.168.1.1",
+             "derivation": "MAC carrying the most public-IP frames over all 25 captures, and the IP it claims most in ARP"},
+ "arp_spoof_rule": {
+  "spoofer": "a MAC other than the gateway MAC that sends an ARP frame (sender hardware address = MAC) claiming the gateway IP (sender protocol address), in a device's capture",
+  "join_gap_s": 3600,
+  "margin_s": 600,
+  "window": "spoofed claims of one MAC in one capture joined when gaps <= join_gap_s; window = [first claim - margin_s, max(last claim, last public-IP frame via the spoofer at most join_gap_s after the last claim) + margin_s)",
+  "removed": "inside the window: every frame with the spoofer's MAC as Ethernet source or destination",
+  "applied_to": "all 25 devices; extractor v3 skips the frames (episodes of kind arp_spoof with a mac field)"
+ },
+ "expected_spoof_from_diagnostic": {"BelkinCamera": ["24:fd:52:f0:4c:23"]},
+ "check_guards_on_kept_frames": {
+  "no_gateway_ip_claim_by_other_mac": true,
+  "public_ip_frames_via_non_gateway_mac_max_share": 0.001,
+  "udp_per_source_minute_max": 10000,
+  "icmp_echo_reply_per_source_minute_max": 300,
+  "note": "check-only guards (no cleaning); maxima seen in the diagnostic on kept frames: UDP 2,221/min (Ring cloud video), echo replies 40/min (router)"
+ },
+ "f90_fix_rule": "rows whose F90 vector occurs in another device (raw rows, same method as amendment 02) and are not already in the F100/F65 union are dropped in F90 loads only (configs/unsw_drop_rows.json key rows_F90_extra); F100 and F65 rows are unchanged",
+ "pinning": "configs/s4b_outputs_sha256.json lists sha256 of data/processed_unsw/* (top level), configs/unsw_drop_rows.json, configs/unsw_episodes.json, results/s4b_unsw_audit.json, results/s4b_traffic_scan.json, checkpoints/step4b_check.json; it and the listed files are added to configs/frozen_hashes.json (S6 entry); step6_check verifies them; S6_FILES gains configs/amendment_04.json and configs/amendment_05.json"
+}

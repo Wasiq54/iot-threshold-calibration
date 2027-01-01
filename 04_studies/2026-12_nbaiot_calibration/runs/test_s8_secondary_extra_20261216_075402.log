@@ -1,0 +1,20 @@
+PASS median, not mean: diffs -10,-10,-40,0 -> median -10
+PASS a zero difference is not counted as lower
+PASS worst_device on errors {1: .2, 2: .7, 3: .4} -> device 2, 70 pp
+PASS N-BaIoT: 9 devices in each of the 4 arms
+PASS N-BaIoT: 500 eligible draws per device and arm
+PASS UNSW: 25 devices in each of the 4 arms
+PASS UNSW: 500 eligible draws per device and arm
+PASS N-BaIoT filter: one setting only
+PASS UNSW filter: one setting only
+PASS nbaiot base1: worst device and error match an independent pandas computation
+PASS nbaiot A4: worst device and error match an independent pandas computation
+PASS nbaiot C4: worst device and error match an independent pandas computation
+PASS nbaiot T1000: worst device and error match an independent pandas computation
+PASS unsw base1: worst device and error match an independent pandas computation
+PASS unsw A4: worst device and error match an independent pandas computation
+PASS unsw C4: worst device and error match an independent pandas computation
+PASS unsw T1000: worst device and error match an independent pandas computation
+PASS gafgyt: n devices, median and n lower match an independent computation
+PASS mirai: n devices, median and n lower match an independent computation
+ALL PASS

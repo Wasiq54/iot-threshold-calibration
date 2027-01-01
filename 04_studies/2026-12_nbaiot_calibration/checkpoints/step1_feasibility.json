@@ -1,0 +1,157 @@
+{
+ "benign_rows": {
+  "1": 49548,
+  "2": 13113,
+  "3": 39100,
+  "4": 175240,
+  "5": 62154,
+  "6": 98514,
+  "7": 52150,
+  "8": 46585,
+  "9": 19528
+ },
+ "reserve_rows": {
+  "1": 14864,
+  "2": 3933,
+  "3": 11730,
+  "4": 52572,
+  "5": 18646,
+  "6": 29554,
+  "7": 15645,
+  "8": 13975,
+  "9": 5858
+ },
+ "eval_rows": {
+  "1": 34684,
+  "2": 9180,
+  "3": 27370,
+  "4": 122668,
+  "5": 43508,
+  "6": 68960,
+  "7": 36505,
+  "8": 32610,
+  "9": 13670
+ },
+ "row_order_lag1_autocorr": {
+  "1": {
+   "file_order": 0.7866,
+   "shuffled": 0.0065
+  },
+  "2": {
+   "file_order": 0.2788,
+   "shuffled": -0.0004
+  },
+  "3": {
+   "file_order": 0.7689,
+   "shuffled": 0.0056
+  },
+  "4": {
+   "file_order": 0.9977,
+   "shuffled": 0.0019
+  },
+  "5": {
+   "file_order": 0.9967,
+   "shuffled": 0.0073
+  },
+  "6": {
+   "file_order": 0.9828,
+   "shuffled": -0.0016
+  },
+  "7": {
+   "file_order": 0.9926,
+   "shuffled": 0.0
+  },
+  "8": {
+   "file_order": 0.9985,
+   "shuffled": 0.0088
+  },
+  "9": {
+   "file_order": 0.997,
+   "shuffled": 0.0003
+  }
+ },
+ "expected_false_alarms_eval": {
+  "0.01": {
+   "1": 346.8,
+   "2": 91.8,
+   "3": 273.7,
+   "4": 1226.7,
+   "5": 435.1,
+   "6": 689.6,
+   "7": 365.1,
+   "8": 326.1,
+   "9": 136.7
+  },
+  "0.001": {
+   "1": 34.7,
+   "2": 9.2,
+   "3": 27.4,
+   "4": 122.7,
+   "5": 43.5,
+   "6": 69.0,
+   "7": 36.5,
+   "8": 32.6,
+   "9": 13.7
+  }
+ },
+ "warn_alpha_0.001_min_expected_fa": 9.2,
+ "s1_eligibility": {
+  "N1000_k1": {
+   "infeasible_partitions": 0,
+   "of": 180
+  },
+  "N1000_k2": {
+   "infeasible_partitions": 0,
+   "of": 180
+  },
+  "N1000_k4": {
+   "infeasible_partitions": 0,
+   "of": 180
+  },
+  "N5000_k1": {
+   "infeasible_partitions": 0,
+   "of": 180
+  },
+  "N5000_k2": {
+   "infeasible_partitions": 0,
+   "of": 180
+  },
+  "N5000_k4": {
+   "infeasible_partitions": 0,
+   "of": 180
+  }
+ },
+ "s2_eligibility": {
+  "N1000_k1": {
+   "devices_with_missing_cells": []
+  },
+  "N1000_k2": {
+   "devices_with_missing_cells": []
+  },
+  "N1000_k4": {
+   "devices_with_missing_cells": []
+  },
+  "N1000_k8": {
+   "devices_with_missing_cells": []
+  },
+  "N5000_k1": {
+   "devices_with_missing_cells": []
+  },
+  "N5000_k2": {
+   "devices_with_missing_cells": []
+  },
+  "N5000_k4": {
+   "devices_with_missing_cells": []
+  },
+  "N5000_k8": {
+   "devices_with_missing_cells": []
+  }
+ },
+ "s1_train_rows_min_max": [
+  128774,
+  312818
+ ],
+ "partitions_file": "configs/s1_partitions.json",
+ "failures": [],
+ "passed": true
+}

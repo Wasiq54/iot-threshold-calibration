@@ -1,0 +1,16 @@
+N-BaIoT A1_A4own_vs_C4own max diff 2.9e-15 p 0.673828 0.673828
+N-BaIoT A2_A4c1_vs_C4own max diff 4.4e-15 p 0.150391 0.150391
+N-BaIoT A3_A4own_vs_k1own max diff 3.1e-15 p 0.5 0.5
+N-BaIoT A3_A4c1_vs_k1own max diff 6.7e-15 p 0.248047 0.248047
+N-BaIoT replay_A4c1_vs_C4c1 max diff 4.4e-15 p 0.248047 0.248047
+N-BaIoT B1 7.3e-15
+N-BaIoT B2 6.9e-15
+UNSW A1_A4own_vs_C4own max diff 4.7e-15 p 7e-05 7e-05
+UNSW A2_A4c1_vs_C4own max diff 5.3e-15 p 0.005255 0.005255
+UNSW A3_A4own_vs_k1own max diff 3.1e-15 p 0.000125 0.000125
+UNSW A3_A4c1_vs_k1own max diff 3.8e-15 p 0.090865 0.090865
+UNSW replay_A4c1_vs_C4c1 max diff 7.1e-15 p 0.126052 0.126052
+UNSW B1 1.6e-14
+UNSW B2 1.6e-14
+UNSW B3 1.6e-14
+WORST 1.6209256159527285e-14 PASS

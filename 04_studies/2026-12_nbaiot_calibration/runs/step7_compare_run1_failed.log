@@ -1,0 +1,1 @@
+{"passed": false, "stages_ok": true, "files_compared": 2845, "status_counts": {"exact": 2844, "diff": 1}, "missing": ["data/processed/.gitkeep", "results/.gitkeep"], "gpu_peak_mib": 8949}

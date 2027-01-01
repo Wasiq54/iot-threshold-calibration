@@ -1,0 +1,2402 @@
+{
+ "N": {
+  "value": "1,000",
+  "raw": 1000,
+  "source": "protocol.md (contains 'N = 1,000 rows and α = 0.01 (primary)')"
+ },
+ "N_alt": {
+  "value": "5,000",
+  "raw": 5000,
+  "source": "protocol.md (contains 'Sensitivity settings: N = 5,000 and α = 0.001')"
+ },
+ "alpha": {
+  "value": "0.01",
+  "raw": 0.01,
+  "source": "protocol.md (contains 'α = 0.01')"
+ },
+ "alpha_pct": {
+  "value": "1",
+  "raw": 1,
+  "source": "protocol.md (contains 'α = 0.01')"
+ },
+ "alpha_alt_pct": {
+  "value": "0.1",
+  "raw": 0.1,
+  "source": "protocol.md (contains 'α = 0.001')"
+ },
+ "k": {
+  "value": "4",
+  "raw": 4,
+  "source": "protocol.md (contains 'k = 4')"
+ },
+ "k_two": {
+  "value": "2",
+  "raw": 2,
+  "source": "protocol.md (contains 'k ∈ {1, 2, 4}')"
+ },
+ "rows_per_device_A4": {
+  "value": "250",
+  "raw": 250,
+  "source": "protocol.md (contains 'one run of N/k rows each')"
+ },
+ "R": {
+  "value": "20",
+  "raw": 20,
+  "source": "protocol.md (contains 'R = 20 random partitions')"
+ },
+ "draws_per_partition": {
+  "value": "25",
+  "raw": 25,
+  "source": "protocol.md (contains 'S1: 25 per (d, partition, arm, k), so 500 per (d, arm, k)')"
+ },
+ "draws": {
+  "value": "500",
+  "raw": 500,
+  "source": "protocol.md (contains 'so 500 per (d, arm, k)')"
+ },
+ "reserve_pct": {
+  "value": "30",
+  "raw": 30,
+  "source": "protocol.md (contains 'reserve** (first 30%')"
+ },
+ "eval_pct": {
+  "value": "70",
+  "raw": 70,
+  "source": "protocol.md (contains 'evaluation** set (last 70%')"
+ },
+ "n_t_small": {
+  "value": "100",
+  "raw": 100,
+  "source": "protocol.md (contains 'n_t ∈ {100, 300, 1,000}')"
+ },
+ "n_t_mid": {
+  "value": "300",
+  "raw": 300,
+  "source": "protocol.md (contains 'n_t ∈ {100, 300, 1,000}')"
+ },
+ "boot": {
+  "value": "10,000",
+  "raw": 10000,
+  "source": "protocol.md (contains '10,000 resamples, seed 13')"
+ },
+ "train_cap": {
+  "value": "100,000",
+  "raw": 100000,
+  "source": "protocol.md (contains 'capped at 100,000 per device')"
+ },
+ "val_pct": {
+  "value": "10",
+  "raw": 10,
+  "source": "protocol.md (contains 'the last 10% in row order')"
+ },
+ "if_trees": {
+  "value": "200",
+  "raw": 200,
+  "source": "protocol.md (contains 'IsolationForest with 200 trees, max_samples 256')"
+ },
+ "if_maxsamples": {
+  "value": "256",
+  "raw": 256,
+  "source": "protocol.md (contains 'max_samples 256')"
+ },
+ "lr": {
+  "value": "10^{-3}",
+  "raw": 0.001,
+  "source": "protocol.md (contains 'learning rate 1e-3')"
+ },
+ "batch": {
+  "value": "1,024",
+  "raw": 1024,
+  "source": "protocol.md (contains 'batch 1,024')"
+ },
+ "min_supports": {
+  "value": "7",
+  "raw": 7,
+  "source": "protocol.md (contains 'D_d < 0 for at least 7 of 9 devices')"
+ },
+ "regret_margin_pp": {
+  "value": "2",
+  "raw": 2,
+  "source": "protocol.md (contains 'is at most 2 percentage points')"
+ },
+ "min_replicates": {
+  "value": "17",
+  "raw": 17,
+  "source": "amendments/amendment_02_2026-12-15.md (contains 'D_d < 0 on ≥ 17 of 25 devices')"
+ },
+ "p_rule": {
+  "value": "0.05",
+  "raw": 0.05,
+  "source": "protocol.md (contains 'one-sided p < 0.05')"
+ },
+ "syn_per_min": {
+  "value": "300",
+  "raw": 300,
+  "source": "amendments/amendment_04_2026-12-15.md (contains '≥ 300 TCP SYN (SYN set, ACK clear)')"
+ },
+ "ports_per_min": {
+  "value": "100",
+  "raw": 100,
+  "source": "amendments/amendment_04_2026-12-15.md (contains 'SYNs to ≥ 100 distinct device TCP ports')"
+ },
+ "episode_margin_min": {
+  "value": "10",
+  "raw": 10,
+  "source": "amendments/amendment_04_2026-12-15.md (contains '10 minutes before the first flagged minute')"
+ },
+ "e30": {
+  "value": "30",
+  "raw": 30,
+  "source": "amendments/amendment_01_2026-12-14.md (contains 'original training rule (30 epochs, patience 3)')"
+ },
+ "f65_partitions": {
+  "value": "5",
+  "raw": 5,
+  "source": "amendments/amendment_02_2026-12-15.md (contains 'F65 with R = 5 partitions per device')"
+ },
+ "hpHp_cols": {
+  "value": "35",
+  "raw": 35,
+  "source": "amendments/amendment_02_2026-12-15.md (contains 'F100 without the 35 HpHp columns')"
+ },
+ "pcc_cols": {
+  "value": "10",
+  "raw": 10,
+  "source": "amendments/amendment_04_2026-12-15.md (contains 'F100 without the 10 `*_pcc` columns')"
+ },
+ "hhjit_cols": {
+  "value": "15",
+  "raw": 15,
+  "source": "amendments/amendment_01_2026-12-14.md (contains 'all 15 HH_jit columns dropped')"
+ },
+ "hhjit_ts_cols": {
+  "value": "10",
+  "raw": 10,
+  "source": "amendments/amendment_01_2026-12-14.md (contains 'the 10 `HH_jit_L*_{mean,variance}` columns contain absolute Unix timestamps')"
+ },
+ "shared_rows": {
+  "value": "115",
+  "raw": 115,
+  "source": "amendments/amendment_01_2026-12-14.md (contains 'the 115 rows (union of both feature sets) are removed')"
+ },
+ "epochs": {
+  "value": "400",
+  "raw": 400,
+  "source": "configs/amendment_01.json → max_epochs"
+ },
+ "patience": {
+  "value": "10",
+  "raw": 10,
+  "source": "configs/amendment_01.json → patience"
+ },
+ "un_min_packets": {
+  "value": "20,000",
+  "raw": 20000,
+  "source": "configs/amendment_02.json → min_packets"
+ },
+ "un_max_rows": {
+  "value": "200,000",
+  "raw": 200000,
+  "source": "configs/amendment_02.json → max_rows_per_device"
+ },
+ "un_n_excluded": {
+  "value": "2",
+  "raw": 2,
+  "source": "configs/amendment_02.json → excluded"
+ },
+ "nb_devices": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows"
+ },
+ "nb_rows_min": {
+  "value": "13,105",
+  "raw": 13105,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows (min)"
+ },
+ "nb_rows_max": {
+  "value": "175,218",
+  "raw": 175218,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows (max)"
+ },
+ "nb_rows_total": {
+  "value": "555,817",
+  "raw": 555817,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows (sum)"
+ },
+ "un_devices": {
+  "value": "25",
+  "raw": 25,
+  "source": "results/s4b_unsw_audit.json → after_drop"
+ },
+ "un_rows_min": {
+  "value": "32,838",
+  "raw": 32838,
+  "source": "results/s4b_unsw_audit.json → after_drop.rows (min)"
+ },
+ "un_rows_max": {
+  "value": "198,978",
+  "raw": 198978,
+  "source": "results/s4b_unsw_audit.json → after_drop.rows (max)"
+ },
+ "un_rows_total": {
+  "value": "4,033,727",
+  "raw": 4033727,
+  "source": "results/s4b_unsw_audit.json → after_drop.rows (sum)"
+ },
+ "un_eval_min": {
+  "value": "22,987",
+  "raw": 22987,
+  "source": "results/s4b_unsw_audit.json → after_drop.eval (min)"
+ },
+ "un_unused": {
+  "value": "16",
+  "raw": 16,
+  "source": "25 devices − test device − 4 training − 4 calibration"
+ },
+ "un_devices_with_episodes": {
+  "value": "5",
+  "raw": 5,
+  "source": "configs/unsw_episodes.json → devices with ≥ 1 episode"
+ },
+ "nb_auc_min": {
+  "value": "0.936",
+  "raw": 0.9364461365931064,
+  "source": "results/step3b_convergence_F100.json → C2.*.auc (min)"
+ },
+ "nb_auc_max": {
+  "value": "0.999",
+  "raw": 0.9994928358305744,
+  "source": "results/step3b_convergence_F100.json → C2.*.auc (max)"
+ },
+ "nb_auc_dev1": {
+  "value": "0.999",
+  "raw": 0.9994928358305744,
+  "source": "results/step3b_convergence_F100.json → C2.1.auc"
+ },
+ "nb_rows_dev1": {
+  "value": "49,543",
+  "raw": 49543,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows.1"
+ },
+ "nb_auc_dev2": {
+  "value": "0.982",
+  "raw": 0.9816676370050397,
+  "source": "results/step3b_convergence_F100.json → C2.2.auc"
+ },
+ "nb_rows_dev2": {
+  "value": "13,105",
+  "raw": 13105,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows.2"
+ },
+ "nb_auc_dev3": {
+  "value": "0.986",
+  "raw": 0.9859517013046035,
+  "source": "results/step3b_convergence_F100.json → C2.3.auc"
+ },
+ "nb_rows_dev3": {
+  "value": "39,079",
+  "raw": 39079,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows.3"
+ },
+ "nb_auc_dev4": {
+  "value": "0.989",
+  "raw": 0.989419270256898,
+  "source": "results/step3b_convergence_F100.json → C2.4.auc"
+ },
+ "nb_rows_dev4": {
+  "value": "175,218",
+  "raw": 175218,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows.4"
+ },
+ "nb_auc_dev5": {
+  "value": "0.990",
+  "raw": 0.9896653116997637,
+  "source": "results/step3b_convergence_F100.json → C2.5.auc"
+ },
+ "nb_rows_dev5": {
+  "value": "62,145",
+  "raw": 62145,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows.5"
+ },
+ "nb_auc_dev6": {
+  "value": "0.936",
+  "raw": 0.9364461365931064,
+  "source": "results/step3b_convergence_F100.json → C2.6.auc"
+ },
+ "nb_rows_dev6": {
+  "value": "98,500",
+  "raw": 98500,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows.6"
+ },
+ "nb_auc_dev7": {
+  "value": "0.965",
+  "raw": 0.9654632259068482,
+  "source": "results/step3b_convergence_F100.json → C2.7.auc"
+ },
+ "nb_rows_dev7": {
+  "value": "52,142",
+  "raw": 52142,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows.7"
+ },
+ "nb_auc_dev8": {
+  "value": "0.996",
+  "raw": 0.9955454501273776,
+  "source": "results/step3b_convergence_F100.json → C2.8.auc"
+ },
+ "nb_rows_dev8": {
+  "value": "46,575",
+  "raw": 46575,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows.8"
+ },
+ "nb_auc_dev9": {
+  "value": "0.998",
+  "raw": 0.9983644910417765,
+  "source": "results/step3b_convergence_F100.json → C2.9.auc"
+ },
+ "nb_rows_dev9": {
+  "value": "19,510",
+  "raw": 19510,
+  "source": "results/step3b_audit_F100_clean.json → benign_rows.9"
+ },
+ "nb_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/decision.json → D_d (count)"
+ },
+ "nb_neg": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/decision.json → n_negative"
+ },
+ "nb_medD": {
+  "value": "\\ensuremath{-}8.3",
+  "raw": -8.347704199000093,
+  "source": "results/decision.json → median_D ×100 (pp)"
+ },
+ "nb_ciLo": {
+  "value": "\\ensuremath{-}9.1",
+  "raw": -9.0878160650216,
+  "source": "results/decision.json → boot95_CI_median_D[0] ×100"
+ },
+ "nb_ciHi": {
+  "value": "\\ensuremath{-}2.2",
+  "raw": -2.227125189646453,
+  "source": "results/decision.json → boot95_CI_median_D[1] ×100"
+ },
+ "nb_p": {
+  "value": "0.002",
+  "raw": 0.001953125,
+  "source": "results/decision.json → wilcoxon_one_sided_p"
+ },
+ "nb_decision": {
+  "value": "supports",
+  "raw": null,
+  "source": "results/decision.json → decision"
+ },
+ "nb_base_neg": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_base.n_negative"
+ },
+ "nb_base_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_base"
+ },
+ "nb_base_medD": {
+  "value": "\\ensuremath{-}11.2",
+  "raw": -11.167347353154458,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_base.median_D ×100"
+ },
+ "nb_base_p": {
+  "value": "0.002",
+  "raw": 0.001953125,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_base p"
+ },
+ "nb_T1000_neg": {
+  "value": "2",
+  "raw": 2,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_T1000.n_negative"
+ },
+ "nb_T1000_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_T1000"
+ },
+ "nb_T1000_medD": {
+  "value": "0.5",
+  "raw": 0.5346702805570801,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_T1000.median_D ×100"
+ },
+ "nb_T1000_p": {
+  "value": "0.850",
+  "raw": 0.849609375,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_T1000 p"
+ },
+ "nb_A2C2_neg": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/decision.json → secondary_descriptive.A2_vs_C2.n_negative"
+ },
+ "nb_A2C2_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/decision.json → secondary_descriptive.A2_vs_C2"
+ },
+ "nb_A2C2_medD": {
+  "value": "\\ensuremath{-}5.7",
+  "raw": -5.673923287671235,
+  "source": "results/decision.json → secondary_descriptive.A2_vs_C2.median_D ×100"
+ },
+ "nb_A2C2_p": {
+  "value": "0.002",
+  "raw": 0.001953125,
+  "source": "results/decision.json → secondary_descriptive.A2_vs_C2 p"
+ },
+ "nb_cells": {
+  "value": "48",
+  "raw": 48,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_C4_* (count)"
+ },
+ "nb_cells_negmed": {
+  "value": "48",
+  "raw": 48,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_C4_* with median_D < 0"
+ },
+ "nb_cells_minneg": {
+  "value": "7",
+  "raw": 7,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_C4_* min n_negative"
+ },
+ "un_n": {
+  "value": "25",
+  "raw": 25,
+  "source": "results/decision_unsw.json → D_d (count)"
+ },
+ "un_neg": {
+  "value": "24",
+  "raw": 24,
+  "source": "results/decision_unsw.json → n_negative"
+ },
+ "un_medD": {
+  "value": "\\ensuremath{-}6.2",
+  "raw": -6.195926815796741,
+  "source": "results/decision_unsw.json → median_D ×100 (pp)"
+ },
+ "un_ciLo": {
+  "value": "\\ensuremath{-}11.0",
+  "raw": -10.953277765693652,
+  "source": "results/decision_unsw.json → boot95_CI_median_D[0] ×100"
+ },
+ "un_ciHi": {
+  "value": "\\ensuremath{-}3.8",
+  "raw": -3.7707228915662636,
+  "source": "results/decision_unsw.json → boot95_CI_median_D[1] ×100"
+ },
+ "un_p": {
+  "value": "\\ensuremath{6.0\\times 10^{-8}}",
+  "raw": 5.960464477539063e-08,
+  "source": "results/decision_unsw.json → p_exact"
+ },
+ "un_decision": {
+  "value": "replicates",
+  "raw": null,
+  "source": "results/decision_unsw.json → decision"
+ },
+ "un_base_neg": {
+  "value": "24",
+  "raw": 24,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_base.n_negative"
+ },
+ "un_base_n": {
+  "value": "25",
+  "raw": 25,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_base"
+ },
+ "un_base_medD": {
+  "value": "\\ensuremath{-}9.9",
+  "raw": -9.91239027892451,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_base.median_D ×100"
+ },
+ "un_base_p": {
+  "value": "\\ensuremath{6.0\\times 10^{-8}}",
+  "raw": 5.960464477539063e-08,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_base p"
+ },
+ "un_T1000_neg": {
+  "value": "10",
+  "raw": 10,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T1000.n_negative"
+ },
+ "un_T1000_n": {
+  "value": "25",
+  "raw": 25,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T1000"
+ },
+ "un_T1000_medD": {
+  "value": "0.3",
+  "raw": 0.33325803921568986,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T1000.median_D ×100"
+ },
+ "un_T1000_p": {
+  "value": "0.729",
+  "raw": 0.7287978231906891,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T1000 p"
+ },
+ "un_A2C2_neg": {
+  "value": "25",
+  "raw": 25,
+  "source": "results/decision_unsw.json → secondary_descriptive.A2_vs_C2.n_negative"
+ },
+ "un_A2C2_n": {
+  "value": "25",
+  "raw": 25,
+  "source": "results/decision_unsw.json → secondary_descriptive.A2_vs_C2"
+ },
+ "un_A2C2_medD": {
+  "value": "\\ensuremath{-}5.2",
+  "raw": -5.213192375345516,
+  "source": "results/decision_unsw.json → secondary_descriptive.A2_vs_C2.median_D ×100"
+ },
+ "un_A2C2_p": {
+  "value": "\\ensuremath{3.0\\times 10^{-8}}",
+  "raw": 2.9802322387695312e-08,
+  "source": "results/decision_unsw.json → secondary_descriptive.A2_vs_C2 p"
+ },
+ "un_T300_neg": {
+  "value": "12",
+  "raw": 12,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T300.n_negative"
+ },
+ "un_T300_n": {
+  "value": "25",
+  "raw": 25,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T300"
+ },
+ "un_T300_medD": {
+  "value": "0.1",
+  "raw": 0.12143915770093955,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T300.median_D ×100"
+ },
+ "un_T300_p": {
+  "value": "0.396",
+  "raw": 0.39573797583580017,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T300 p"
+ },
+ "un_T100_neg": {
+  "value": "16",
+  "raw": 16,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T100.n_negative"
+ },
+ "un_T100_n": {
+  "value": "25",
+  "raw": 25,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T100"
+ },
+ "un_T100_medD": {
+  "value": "\\ensuremath{-}0.6",
+  "raw": -0.5553775174353653,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T100.median_D ×100"
+ },
+ "un_T100_p": {
+  "value": "0.105",
+  "raw": 0.10496959090232849,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_T100 p"
+ },
+ "un_cells": {
+  "value": "24",
+  "raw": 24,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_C4_* (count)"
+ },
+ "un_cells_negmed": {
+  "value": "24",
+  "raw": 24,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_C4_* with median_D < 0"
+ },
+ "un_cells_minneg": {
+  "value": "21",
+  "raw": 21,
+  "source": "results/decision_unsw.json → secondary_descriptive.A4_vs_C4_* min n_negative"
+ },
+ "nb_regret_pp": {
+  "value": "0.14",
+  "raw": 0.13887981732289983,
+  "source": "results/decision.json → median_regret_diff_pp"
+ },
+ "cells_total": {
+  "value": "72",
+  "raw": 72,
+  "source": "nb_cells + un_cells"
+ },
+ "nb_fpr_base1": {
+  "value": "16.9",
+  "raw": 16.878712110224797,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.base1.mean_fpr ×100"
+ },
+ "nb_over2a_base1": {
+  "value": "71",
+  "raw": 71.2,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.base1.over_2a ×100"
+ },
+ "nb_fpr_C4": {
+  "value": "14.2",
+  "raw": 14.194691805656268,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.C4.mean_fpr ×100"
+ },
+ "nb_over2a_C4": {
+  "value": "67",
+  "raw": 67.0,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.C4.over_2a ×100"
+ },
+ "nb_fpr_A4": {
+  "value": "3.5",
+  "raw": 3.5219342372383835,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.A4.mean_fpr ×100"
+ },
+ "nb_over2a_A4": {
+  "value": "60",
+  "raw": 59.599999999999994,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.A4.over_2a ×100"
+ },
+ "nb_fpr_T100": {
+  "value": "7.3",
+  "raw": 7.305260252124033,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.T100.mean_fpr ×100"
+ },
+ "nb_over2a_T100": {
+  "value": "88",
+  "raw": 88.2,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.T100.over_2a ×100"
+ },
+ "nb_fpr_T300": {
+  "value": "7.0",
+  "raw": 6.9604637610035835,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.T300.mean_fpr ×100"
+ },
+ "nb_over2a_T300": {
+  "value": "79",
+  "raw": 78.60000000000001,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.T300.over_2a ×100"
+ },
+ "nb_fpr_T1000": {
+  "value": "3.4",
+  "raw": 3.3569514140681607,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.T1000.mean_fpr ×100"
+ },
+ "nb_over2a_T1000": {
+  "value": "72",
+  "raw": 71.8,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.T1000.over_2a ×100"
+ },
+ "nb_A4_times_alpha": {
+  "value": "3.5",
+  "raw": 3.521934237238383,
+  "source": "results/s6_posthoc.json → nbaiot…A4.mean_fpr / α"
+ },
+ "nb_sym_neg": {
+  "value": "6",
+  "raw": 6,
+  "source": "results/s6_posthoc.json → nbaiot.symmetric_A4_minus_C4.n_negative"
+ },
+ "nb_sym_p": {
+  "value": "0.248",
+  "raw": 0.248046875,
+  "source": "results/s6_posthoc.json → nbaiot.symmetric_A4_minus_C4.p_exact_nominal"
+ },
+ "un_fpr_base1": {
+  "value": "13.3",
+  "raw": 13.340047638773814,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.base1.mean_fpr ×100"
+ },
+ "un_over2a_base1": {
+  "value": "69",
+  "raw": 69.0,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.base1.over_2a ×100"
+ },
+ "un_fpr_C4": {
+  "value": "10.3",
+  "raw": 10.298804609254402,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.C4.mean_fpr ×100"
+ },
+ "un_over2a_C4": {
+  "value": "62",
+  "raw": 62.2,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.C4.over_2a ×100"
+ },
+ "un_fpr_A4": {
+  "value": "3.0",
+  "raw": 3.0446345979360108,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.A4.mean_fpr ×100"
+ },
+ "un_over2a_A4": {
+  "value": "37",
+  "raw": 37.4,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.A4.over_2a ×100"
+ },
+ "un_fpr_T100": {
+  "value": "5.7",
+  "raw": 5.726829584588113,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.T100.mean_fpr ×100"
+ },
+ "un_over2a_T100": {
+  "value": "58",
+  "raw": 57.599999999999994,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.T100.over_2a ×100"
+ },
+ "un_fpr_T300": {
+  "value": "4.3",
+  "raw": 4.263253333333329,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.T300.mean_fpr ×100"
+ },
+ "un_over2a_T300": {
+  "value": "62",
+  "raw": 61.8,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.T300.over_2a ×100"
+ },
+ "un_fpr_T1000": {
+  "value": "4.5",
+  "raw": 4.478061176470584,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.T1000.mean_fpr ×100"
+ },
+ "un_over2a_T1000": {
+  "value": "63",
+  "raw": 62.6,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.T1000.over_2a ×100"
+ },
+ "un_A4_times_alpha": {
+  "value": "3.0",
+  "raw": 3.0446345979360108,
+  "source": "results/s6_posthoc.json → unsw…A4.mean_fpr / α"
+ },
+ "un_sym_neg": {
+  "value": "17",
+  "raw": 17,
+  "source": "results/s6_posthoc.json → unsw.symmetric_A4_minus_C4.n_negative"
+ },
+ "un_sym_p": {
+  "value": "0.126",
+  "raw": 0.12605196237564087,
+  "source": "results/s6_posthoc.json → unsw.symmetric_A4_minus_C4.p_exact_nominal"
+ },
+ "un_tau_higher": {
+  "value": "25",
+  "raw": 25,
+  "source": "results/s6_posthoc.json → unsw.tau.n_tau_A4_higher"
+ },
+ "un_tau_rho": {
+  "value": "\\ensuremath{-}0.62",
+  "raw": -0.6238461538461538,
+  "source": "results/s6_posthoc.json → unsw.tau.spearman_D_vs_tau_quantile_diff"
+ },
+ "un_mc_beyond2se": {
+  "value": "23",
+  "raw": 23,
+  "source": "results/s6_posthoc.json → unsw.mc_noise.n_ratio_below_minus2"
+ },
+ "un_part_neg": {
+  "value": "409",
+  "raw": 409,
+  "source": "results/s6_posthoc.json → unsw.mc_noise.negative_partitions"
+ },
+ "un_part_total": {
+  "value": "500",
+  "raw": 500,
+  "source": "results/s6_posthoc.json → unsw.mc_noise.partitions"
+ },
+ "un_capped_neg": {
+  "value": "24",
+  "raw": 24,
+  "source": "results/s6_posthoc.json → unsw.capped_exclusion.D_d (< 0)"
+ },
+ "un_capped_folds": {
+  "value": "16",
+  "raw": 16,
+  "source": "results/s6_posthoc.json → unsw.capped_exclusion.folds_excluded"
+ },
+ "nb_tau_higher": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s6_nbaiot.json → c_tau.n_tau_A4_higher"
+ },
+ "nb_tau_rho": {
+  "value": "\\ensuremath{-}0.52",
+  "raw": -0.5188329934285483,
+  "source": "results/s6_nbaiot.json → c_tau.spearman_D_vs_quantile_diff"
+ },
+ "nb_if_neg": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/s6_nbaiot.json → d_tradeoff.IF.D_d (< 0)"
+ },
+ "nb_if_medD": {
+  "value": "\\ensuremath{-}10.3",
+  "raw": -10.27033103144644,
+  "source": "results/s6_nbaiot.json → d_tradeoff.IF.D_d (median ×100)"
+ },
+ "nb_if_regret_min": {
+  "value": "9.7",
+  "raw": 9.709748927870855,
+  "source": "results/s6_nbaiot.json → d_tradeoff.IF.regret_diff_pp (min)"
+ },
+ "nb_if_regret_max": {
+  "value": "16.7",
+  "raw": 16.71972168632525,
+  "source": "results/s6_nbaiot.json → d_tradeoff.IF.regret_diff_pp (max)"
+ },
+ "nb_vendor_subsets": {
+  "value": "4",
+  "raw": 4,
+  "source": "results/s6_nbaiot.json → f_vendor_subsets (count)"
+ },
+ "nb_vendor_all_neg": {
+  "value": "all",
+  "raw": null,
+  "source": "results/s6_nbaiot.json → f_vendor_subsets (n_negative == n)"
+ },
+ "nb_vendor_n": {
+  "value": "7",
+  "raw": 7,
+  "source": "results/s6_nbaiot.json → f_vendor_subsets[0].n"
+ },
+ "nb_capped_neg": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s6_nbaiot.json → capped_exclusion.n_negative"
+ },
+ "nb_capped_folds": {
+  "value": "16",
+  "raw": 16,
+  "source": "results/s6_nbaiot.json → capped_exclusion.folds_excluded"
+ },
+ "nb_seed_medD_lo": {
+  "value": "\\ensuremath{-}8.7",
+  "raw": -8.712906038805315,
+  "source": "results/s6_nbaiot.json → R3_median_D_range[0] ×100"
+ },
+ "nb_seed_medD_hi": {
+  "value": "\\ensuremath{-}8.3",
+  "raw": -8.347704199000093,
+  "source": "results/s6_nbaiot.json → R3_median_D_range[1] ×100"
+ },
+ "nb_seeds": {
+  "value": "3",
+  "raw": 3,
+  "source": "results/s6_nbaiot.json → R3_seeds (count)"
+ },
+ "nb_seeds_supports": {
+  "value": "all",
+  "raw": null,
+  "source": "results/s6_nbaiot.json → R3_seeds.*.decision"
+ },
+ "nb_part_neg": {
+  "value": "143",
+  "raw": 143,
+  "source": "results/s6_nbaiot.json → f_partition_signs (sum n_neg)"
+ },
+ "nb_part_total": {
+  "value": "180",
+  "raw": 180,
+  "source": "results/s6_nbaiot.json → f_partition_signs (sum n)"
+ },
+ "nb_mc_min_ratio": {
+  "value": "0.73",
+  "raw": 0.7313237023711708,
+  "source": "results/s6_nbaiot.json → g_D_over_se_min"
+ },
+ "un_brand_groups": {
+  "value": "17",
+  "raw": 17,
+  "source": "results/decision_unsw.json → brand_level.groups"
+ },
+ "un_brand_neg": {
+  "value": "17",
+  "raw": 17,
+  "source": "results/decision_unsw.json → brand_level.n_negative"
+ },
+ "un_brand_p": {
+  "value": "\\ensuremath{7.6\\times 10^{-6}}",
+  "raw": 7.62939453125e-06,
+  "source": "results/decision_unsw.json → brand_level.p_exact"
+ },
+ "un_out_n": {
+  "value": "20",
+  "raw": 20,
+  "source": "results/decision_unsw.json → outside_dependence_cluster.n"
+ },
+ "un_out_neg": {
+  "value": "19",
+  "raw": 19,
+  "source": "results/decision_unsw.json → outside_dependence_cluster.n_negative"
+ },
+ "un_out_p": {
+  "value": "\\ensuremath{1.9\\times 10^{-6}}",
+  "raw": 1.9073486328125e-06,
+  "source": "results/decision_unsw.json → outside_dependence_cluster.p_exact"
+ },
+ "un_cluster_size": {
+  "value": "5",
+  "raw": 5,
+  "source": "results/decision_unsw.json → outside_dependence_cluster.cluster"
+ },
+ "gotham_decision": {
+  "value": "inconclusive",
+  "raw": null,
+  "source": "results/s6_gotham.json → pilot_preregistered_decision"
+ },
+ "s7_files": {
+  "value": "2,845",
+  "raw": 2845,
+  "source": "checkpoints/step7_repro.json → files_compared"
+ },
+ "s7_exact": {
+  "value": "2,844",
+  "raw": 2844,
+  "source": "checkpoints/step7_repro.json → status_counts.exact"
+ },
+ "s7_tol": {
+  "value": "0",
+  "raw": 0,
+  "source": "checkpoints/step7_repro.json → tolerance_matches"
+ },
+ "nb_underhalf_base1": {
+  "value": "19",
+  "raw": 19.2,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.base1.under_half_a ×100"
+ },
+ "nb_underhalf_C4": {
+  "value": "22",
+  "raw": 22.400000000000002,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.C4.under_half_a ×100"
+ },
+ "nb_underhalf_A4": {
+  "value": "25",
+  "raw": 24.8,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.A4.under_half_a ×100"
+ },
+ "nb_underhalf_T100": {
+  "value": "6",
+  "raw": 6.2,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.T100.under_half_a ×100"
+ },
+ "nb_underhalf_T300": {
+  "value": "9",
+  "raw": 9.4,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.T300.under_half_a ×100"
+ },
+ "nb_underhalf_T1000": {
+  "value": "7",
+  "raw": 7.199999999999999,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.median_over_devices.T1000.under_half_a ×100"
+ },
+ "un_underhalf_base1": {
+  "value": "26",
+  "raw": 26.0,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.base1.under_half_a ×100"
+ },
+ "un_underhalf_C4": {
+  "value": "32",
+  "raw": 31.6,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.C4.under_half_a ×100"
+ },
+ "un_underhalf_A4": {
+  "value": "52",
+  "raw": 52.2,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.A4.under_half_a ×100"
+ },
+ "un_underhalf_T100": {
+  "value": "11",
+  "raw": 11.0,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.T100.under_half_a ×100"
+ },
+ "un_underhalf_T300": {
+  "value": "6",
+  "raw": 6.2,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.T300.under_half_a ×100"
+ },
+ "un_underhalf_T1000": {
+  "value": "3",
+  "raw": 3.0,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.median_over_devices.T1000.under_half_a ×100"
+ },
+ "un_tau_rho_score": {
+  "value": "0.03",
+  "raw": 0.02846153846153846,
+  "source": "results/s6_posthoc.json → unsw.tau.spearman_D_vs_tau_diff"
+ },
+ "nb_mc_beyond2se": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/decision.json → D_d / results/s6_nbaiot.json → g_mc_se (count D/se < −2)"
+ },
+ "nb_f115_regret": {
+  "value": "2.7",
+  "raw": 2.679403019352553,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_C4_F115_AE_S1_R1_N1000_a0.01.median_regret_diff_pp"
+ },
+ "nb_f115_neg": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/decision.json → secondary_descriptive.A4_vs_C4_F115_AE_S1_R1_N1000_a0.01.n_negative"
+ },
+ "nb_train_sets": {
+  "value": "98",
+  "raw": 98,
+  "source": "amendments/amendment_01_2026-12-14.md (contains 'The 180 folds use 98 distinct 4-device training sets')"
+ },
+ "nb_folds": {
+  "value": "180",
+  "raw": 180,
+  "source": "amendments/amendment_01_2026-12-14.md (contains 'The 180 folds use 98 distinct 4-device training sets')"
+ },
+ "nb_T300_neg": {
+  "value": "5",
+  "raw": 5,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T300 n_negative"
+ },
+ "nb_T300_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T300 n"
+ },
+ "nb_T300_medD": {
+  "value": "0.0",
+  "raw": -0.04447784763853997,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T300 median_D ×100"
+ },
+ "nb_T300_p": {
+  "value": "0.410",
+  "raw": 0.41015625,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T300 p_nominal"
+ },
+ "nb_T100_neg": {
+  "value": "6",
+  "raw": 6,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T100 n_negative"
+ },
+ "nb_T100_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T100 n"
+ },
+ "nb_T100_medD": {
+  "value": "\\ensuremath{-}1.0",
+  "raw": -0.9562412047971105,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T100 median_D ×100"
+ },
+ "nb_T100_p": {
+  "value": "0.248",
+  "raw": 0.248046875,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T100 p_nominal"
+ },
+ "nb_Tdd_neg": {
+  "value": "1",
+  "raw": 1,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T1000_dedup n_negative"
+ },
+ "nb_Tdd_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T1000_dedup n"
+ },
+ "nb_Tdd_medD": {
+  "value": "2.5",
+  "raw": 2.4903165525165,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T1000_dedup median_D ×100"
+ },
+ "nb_Tdd_p": {
+  "value": "0.980",
+  "raw": 0.98046875,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T1000_dedup p_nominal"
+ },
+ "nb_worst_C4": {
+  "value": "28.7",
+  "raw": 28.707794201002834,
+  "source": "results/s8_secondary_outcomes.json → worst_device.nbaiot.C4.error_pp"
+ },
+ "nb_worst_A4": {
+  "value": "21.1",
+  "raw": 21.08101678657074,
+  "source": "results/s8_secondary_outcomes.json → worst_device.nbaiot.A4.error_pp"
+ },
+ "nb_A4_below": {
+  "value": "2",
+  "raw": 2,
+  "source": "results/s6_posthoc.json → nbaiot.fpr_profile.per_device (arm A, k 4, mean_fpr < 0.01)"
+ },
+ "un_worst_C4": {
+  "value": "58.5",
+  "raw": 58.54868135519757,
+  "source": "results/s8_secondary_outcomes.json → worst_device.unsw.C4.error_pp"
+ },
+ "un_worst_A4": {
+  "value": "44.7",
+  "raw": 44.69721303185726,
+  "source": "results/s8_secondary_outcomes.json → worst_device.unsw.A4.error_pp"
+ },
+ "un_A4_below": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/s6_posthoc.json → unsw.fpr_profile.per_device (arm A, k 4, mean_fpr < 0.01)"
+ },
+ "nb_rec_gaf_med": {
+  "value": "\\ensuremath{-}0.18",
+  "raw": -0.18290776036017364,
+  "source": "results/s8_secondary_outcomes.json → family_recall_A4_minus_C4.gafgyt.median_diff_pp"
+ },
+ "nb_rec_gaf_lower": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s8_secondary_outcomes.json → family_recall_A4_minus_C4.gafgyt.n_lower_A4"
+ },
+ "nb_rec_gaf_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s8_secondary_outcomes.json → family_recall_A4_minus_C4.gafgyt.n_devices"
+ },
+ "nb_rec_mir_med": {
+  "value": "0.00",
+  "raw": 0.002469999999998862,
+  "source": "results/s8_secondary_outcomes.json → family_recall_A4_minus_C4.mirai.median_diff_pp"
+ },
+ "nb_rec_mir_lower": {
+  "value": "3",
+  "raw": 3,
+  "source": "results/s8_secondary_outcomes.json → family_recall_A4_minus_C4.mirai.n_lower_A4"
+ },
+ "nb_rec_mir_n": {
+  "value": "7",
+  "raw": 7,
+  "source": "results/s8_secondary_outcomes.json → family_recall_A4_minus_C4.mirai.n_devices"
+ },
+ "nb_partial_cells": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/s6_nbaiot.json → e_partial_cells (distinct A4/C4 settings; = Fig. 4 § marks)"
+ },
+ "nb_elig_minneg": {
+  "value": "7",
+  "raw": 7,
+  "source": "results/s6_nbaiot.json → e_paired_eligible.*_k4 min n_negative"
+ },
+ "nb_elig_maxneg": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/s6_nbaiot.json → e_paired_eligible.*_k4 max n_negative"
+ },
+ "nb_urr_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s6_nbaiot.json → unique_row_recall_A4_minus_C4_primary (count)"
+ },
+ "nb_urr_lower": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s6_nbaiot.json → unique_row_recall_A4_minus_C4_primary (< 0)"
+ },
+ "nb_urr_med": {
+  "value": "\\ensuremath{-}0.10",
+  "raw": -0.10294515067178489,
+  "source": "results/s6_nbaiot.json → unique_row_recall_A4_minus_C4_primary median ×100 (pp)"
+ },
+ "nb_r5_rows": {
+  "value": "\\ensuremath{-}0.23",
+  "raw": -0.2333333333333333,
+  "source": "results/s6_nbaiot.json → R5_spearman.rows_clean"
+ },
+ "nb_r5_rate": {
+  "value": "\\ensuremath{-}0.40",
+  "raw": -0.39999999999999997,
+  "source": "results/s6_nbaiot.json → R5_spearman.rate_proxy_MI_dir_L0.01_weight"
+ },
+ "nb_r5_types": {
+  "value": "4",
+  "raw": 4,
+  "source": "results/s6_nbaiot.json → R5_D_by_type (count; every value < 0)"
+ },
+ "nb_S2_A2C2_neg": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S2,R1,1000,0.01,A2-C2 n_negative"
+ },
+ "nb_S2_A4C4_neg": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S2,R1,1000,0.01,A4-C4 n_negative"
+ },
+ "nb_S2_A8C8_neg": {
+  "value": "7",
+  "raw": 7,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S2,R1,1000,0.01,A8-C8 n_negative"
+ },
+ "nb_S2_T1000_neg": {
+  "value": "1",
+  "raw": 1,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S2,R1,1000,0.01,A4-T1000 n_negative"
+ },
+ "nb_worst_base1": {
+  "value": "37.0",
+  "raw": 36.99477654240244,
+  "source": "results/s8_secondary_outcomes.json → worst_device.nbaiot.base1.error_pp"
+ },
+ "nb_worst_T1000": {
+  "value": "11.4",
+  "raw": 11.386328767123283,
+  "source": "results/s8_secondary_outcomes.json → worst_device.nbaiot.T1000.error_pp"
+ },
+ "nb_worst_dev": {
+  "value": "2",
+  "raw": 2,
+  "source": "results/s8_secondary_outcomes.json → worst_device.nbaiot.A4.device"
+ },
+ "nb_worst_devT": {
+  "value": "7",
+  "raw": 7,
+  "source": "results/s8_secondary_outcomes.json → worst_device.nbaiot.T1000.device"
+ },
+ "un_worst_base1": {
+  "value": "65.5",
+  "raw": 65.47965441017121,
+  "source": "results/s8_secondary_outcomes.json → worst_device.unsw.base1.error_pp"
+ },
+ "un_worst_T1000": {
+  "value": "30.3",
+  "raw": 30.342108207042973,
+  "source": "results/s8_secondary_outcomes.json → worst_device.unsw.T1000.error_pp"
+ },
+ "un_worst_dev": {
+  "value": "CanaryCamera",
+  "raw": null,
+  "source": "results/s8_secondary_outcomes.json → worst_device.unsw.A4.device → results/s4b_unsw_audit.json devices"
+ },
+ "un_worst_devT": {
+  "value": "RingDoorBell",
+  "raw": null,
+  "source": "results/s8_secondary_outcomes.json → worst_device.unsw.T1000.device → results/s4b_unsw_audit.json devices"
+ },
+ "nb_T300dd_neg": {
+  "value": "4",
+  "raw": 4,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T300_dedup n_negative"
+ },
+ "nb_T300dd_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T300_dedup n"
+ },
+ "nb_T300dd_medD": {
+  "value": "0.6",
+  "raw": 0.5738739934639401,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T300_dedup median_D ×100"
+ },
+ "nb_T300dd_p": {
+  "value": "0.715",
+  "raw": 0.71484375,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T300_dedup p_nominal"
+ },
+ "nb_T100dd_neg": {
+  "value": "5",
+  "raw": 5,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T100_dedup n_negative"
+ },
+ "nb_T100dd_n": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T100_dedup n"
+ },
+ "nb_T100dd_medD": {
+  "value": "\\ensuremath{-}0.1",
+  "raw": -0.09482914953423005,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T100_dedup median_D ×100"
+ },
+ "nb_T100dd_p": {
+  "value": "0.500",
+  "raw": 0.5,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S1,R1,1000,0.01,A4-T100_dedup p_nominal"
+ },
+ "nb_S2_T300_neg": {
+  "value": "2",
+  "raw": 2,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S2,R1,1000,0.01,A4-T300 n_negative"
+ },
+ "nb_S2_T100_neg": {
+  "value": "2",
+  "raw": 2,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S2,R1,1000,0.01,A4-T100 n_negative"
+ },
+ "nb_if_regret_med": {
+  "value": "14.5",
+  "raw": 14.457250876668954,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,IF,S1,R1,1000,0.01,A4-C4 median_regret_diff_pp"
+ },
+ "nb_r5_vendors": {
+  "value": "7",
+  "raw": 7,
+  "source": "results/s6_nbaiot.json → R5_descriptors.*.vendor (distinct; median D_d per vendor < 0, from results/decision.json)"
+ },
+ "gotham_k": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/s6_gotham.json → headline_k"
+ },
+ "gotham_folds": {
+  "value": "5",
+  "raw": 5,
+  "source": "results/s6_gotham.json → contrasts.*_k8_A-*.folds"
+ },
+ "gotham_A_lower": {
+  "value": "3",
+  "raw": 3,
+  "source": "results/s6_gotham.json → contrasts.{mlp,rf}_k8_A-{B,C}.absdev.n_negative"
+ },
+ "gotham_A_fpr": {
+  "value": "0",
+  "raw": 0.0,
+  "source": "results/s6_gotham.json → headline_medians_over_folds.{mlp,rf}_A.signed + alpha"
+ },
+ "gotham_mlp_A_regret": {
+  "value": "1.00",
+  "raw": 0.999989027809018,
+  "source": "results/s6_gotham.json → headline_medians_over_folds.mlp_A.regret"
+ },
+ "nb_d2_rows": {
+  "value": "5",
+  "raw": 5,
+  "source": "results/step3b_audit_F100_clean.json → D2_benign_rows_equal_to_attack_any_device (sum)"
+ },
+ "nb_d3_min": {
+  "value": "0.02",
+  "raw": 0.015,
+  "source": "results/step3b_audit_F100_clean.json → D3_benign_within_dup_frac (min ×100)"
+ },
+ "nb_d3_max": {
+  "value": "18.5",
+  "raw": 18.473,
+  "source": "results/step3b_audit_F100_clean.json → D3_benign_within_dup_frac (max ×100)"
+ },
+ "nb_d4_max": {
+  "value": "22.3",
+  "raw": 22.349,
+  "source": "results/step3b_audit_F100_clean.json → D4_role_boundary_overlap.*.eval_in_reserve_frac (max ×100)"
+ },
+ "nb_d5_min": {
+  "value": "94",
+  "raw": 94.25,
+  "source": "results/step3b_audit_F100_clean.json → D5_attack_unique_rows_shared_with_other_devices_frac (min ×100)"
+ },
+ "nb_f3_sets": {
+  "value": "630",
+  "raw": 630,
+  "source": "results/step3b_audit_F100_clean.json → F3_z_extremes_over_630_S1_folds (all 4-device training sets)"
+ },
+ "nb_f3_maxz": {
+  "value": "5,083",
+  "raw": 5083.4453125,
+  "source": "results/step3b_audit_F100_clean.json → F3_z_extremes_over_630_S1_folds.max_abs_z.max"
+ },
+ "nb_f3_rows10": {
+  "value": "1.3",
+  "raw": 1.3363110492787582,
+  "source": "results/step3b_audit_F100_clean.json → F3_z_extremes_over_630_S1_folds.frac_rows_any_gt10.median ×100"
+ },
+ "nb_i1_med": {
+  "value": "5.0",
+  "raw": 5.0486929779600205,
+  "source": "results/step3b_audit_F100_clean.json → I1_S1_fold_max_over_min_device_rows.median"
+ },
+ "nb_t1_max": {
+  "value": "0.28",
+  "raw": 0.2784,
+  "source": "results/step3b_audit_F100_clean.json → T1_within_device_meanKS.*.reserve_vs_eval (max)"
+ },
+ "nb_t2_med": {
+  "value": "0.43",
+  "raw": 0.4271,
+  "source": "results/step3b_audit_F100_clean.json → T2_median_between"
+ },
+ "un_skipped": {
+  "value": "1",
+  "raw": 1,
+  "source": "results/s4b_unsw_audit.json → integrity.*.frames_skipped (sum)"
+ },
+ "un_excl_dev": {
+  "value": "5",
+  "raw": 5,
+  "source": "results/s4b_unsw_audit.json → integrity.* with excluded_frames > 0"
+ },
+ "un_sum_maxdiff": {
+  "value": "488",
+  "raw": 488,
+  "source": "results/s4b_unsw_audit.json → integrity.*.vs_summary (frames + excluded_frames − summary; the two swapped summary counts exchanged; max |diff|)"
+ },
+ "un_tplc_pct": {
+  "value": "4.15",
+  "raw": 4.152,
+  "source": "results/s4b_unsw_audit.json → eval_in_reserve_frac (TPLinkCamera ×100)"
+ },
+ "un_eir_max_other": {
+  "value": "0.19",
+  "raw": 0.191,
+  "source": "results/s4b_unsw_audit.json → eval_in_reserve_frac (max of the other devices ×100)"
+ },
+ "eir_trigger": {
+  "value": "5",
+  "raw": 5,
+  "source": "amendments/amendment_04_2026-12-15.md (contains 'below the 5% trigger')"
+ },
+ "un_pcc_max": {
+  "value": "\\ensuremath{2.5\\times 10^{8}}",
+  "raw": 249040112.0,
+  "source": "results/s4b_unsw_audit.json → top10_max_abs_F100 (max over *_pcc)"
+ },
+ "nb_pcc_max": {
+  "value": "2.81",
+  "raw": 2.81,
+  "source": "amendments/amendment_04_2026-12-15.md (contains 'N-BaIoT's maximum is 2.81')"
+ },
+ "un_coarse_lo": {
+  "value": "27",
+  "raw": 27.318,
+  "source": "results/s4b_unsw_audit.json → after_drop.eval (min of the 3 devices, thousands)"
+ },
+ "un_coarse_hi": {
+  "value": "52",
+  "raw": 52.488,
+  "source": "results/s4b_unsw_audit.json → after_drop.eval (max of the 3 devices, thousands)"
+ },
+ "un_coarse_fa_lo": {
+  "value": "27",
+  "raw": 27.318,
+  "source": "results/s4b_unsw_audit.json → after_drop.eval min × α (0.001)"
+ },
+ "un_coarse_fa_hi": {
+  "value": "52",
+  "raw": 52.488,
+  "source": "results/s4b_unsw_audit.json → after_drop.eval max × α (0.001)"
+ },
+ "nb_S2_Tdd_neg": {
+  "value": "0",
+  "raw": 0,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S2,R1,1000,0.01,A4-T1000_dedup n_negative"
+ },
+ "nb_S2_T300dd_neg": {
+  "value": "1",
+  "raw": 1,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S2,R1,1000,0.01,A4-T300_dedup n_negative"
+ },
+ "nb_S2_T100dd_neg": {
+  "value": "1",
+  "raw": 1,
+  "source": "results/s6_nbaiot_contrasts.csv → F100,AE,S2,R1,1000,0.01,A4-T100_dedup n_negative"
+ },
+ "pcc_thr": {
+  "value": "3",
+  "raw": 3.0,
+  "source": "configs/amendment_04.json → pcc_report.threshold_abs"
+ },
+ "un_pcc_share_max": {
+  "value": "4.6",
+  "raw": 4.6462,
+  "source": "checkpoints/step4b_check.json → devices.*.pcc.rows_any_gt (max ×100)"
+ },
+ "un_pcc_share_dev": {
+  "value": "NetatmoWeatherStation",
+  "raw": null,
+  "source": "checkpoints/step4b_check.json → devices.*.name (device with the max share)"
+ },
+ "un_pcc_share_nonzero": {
+  "value": "24",
+  "raw": 24,
+  "source": "checkpoints/step4b_check.json → devices.*.pcc.rows_any_gt > 0 (count)"
+ },
+ "un_skip_dev": {
+  "value": "NestDropCam",
+  "raw": null,
+  "source": "checkpoints/step4b_check.json → devices.* with frames_skipped > 0"
+ },
+ "un_trunc_dev": {
+  "value": "CanaryCamera",
+  "raw": null,
+  "source": "checkpoints/step4b_check.json → devices.* with truncated_tail"
+ },
+ "un_out_medD": {
+  "value": "\\ensuremath{-}5.6",
+  "raw": -5.61957753910958,
+  "source": "results/decision_unsw.json → outside_dependence_cluster.median_D ×100"
+ },
+ "nb_seed_supports": {
+  "value": "3",
+  "raw": 3,
+  "source": "results/s6_nbaiot.json → R3_seeds.*.decision == supports (count)"
+ },
+ "un_coarse4_lo": {
+  "value": "23",
+  "raw": 22.987,
+  "source": "results/s4b_unsw_audit.json → after_drop.eval (min of the 4 devices, thousands)"
+ },
+ "un_coarse4_fa_lo": {
+  "value": "23",
+  "raw": 22.987000000000002,
+  "source": "results/s4b_unsw_audit.json → after_drop.eval min of the 4 devices × α (0.001)"
+ },
+ "un_shared_max": {
+  "value": "4,791",
+  "raw": 4791,
+  "source": "results/s4b_unsw_audit.json → shared_rows.per_feature_set.F100.rows (max)"
+ },
+ "un_capped_models": {
+  "value": "15",
+  "raw": 15,
+  "source": "results/s6_posthoc.json → unsw.capped_exclusion.n_capped_by_fset.F100"
+ },
+ "un_capped_medD": {
+  "value": "\\ensuremath{-}6.2",
+  "raw": -6.195926815796741,
+  "source": "results/s6_posthoc.json → unsw.capped_exclusion.median ×100"
+ },
+ "un_capped_p": {
+  "value": "\\ensuremath{6.0\\times 10^{-8}}",
+  "raw": 5.960464477539063e-08,
+  "source": "results/s6_posthoc.json → unsw.capped_exclusion.p_exact_nominal"
+ },
+ "nb_sym_med": {
+  "value": "\\ensuremath{-}0.10",
+  "raw": -0.10351467690549998,
+  "source": "results/s6_posthoc.json → nbaiot.symmetric_A4_minus_C4.median"
+ },
+ "un_sym_med": {
+  "value": "\\ensuremath{-}0.13",
+  "raw": -0.12630655269221225,
+  "source": "results/s6_posthoc.json → unsw.symmetric_A4_minus_C4.median"
+ },
+ "un_mc_within_a": {
+  "value": "LiFXBulb",
+  "raw": null,
+  "source": "results/s6_posthoc.json → unsw.mc_noise.devices_within_2se[0] → s4b_unsw_audit.json devices"
+ },
+ "un_mc_within_b": {
+  "value": "TPLinkCamera",
+  "raw": null,
+  "source": "results/s6_posthoc.json → unsw.mc_noise.devices_within_2se[1] → s4b_unsw_audit.json devices"
+ },
+ "ae_n_in": {
+  "value": "100",
+  "raw": 100,
+  "source": "src/common.py → FEATURE_SETS['F100'] (data/processed/manifest.json features minus HH_jit)"
+ },
+ "ae_params": {
+  "value": "27,891",
+  "raw": 27891,
+  "source": "src/ae.py → AE(n_in=F100 size): sum of parameter counts (weights and biases)"
+ },
+ "ae_kb": {
+  "value": "109",
+  "raw": 108.94921875,
+  "source": "src/ae.py → ae_params × 4 bytes (float32) / 1024"
+ },
+ "lv_grid_n": {
+  "value": "41",
+  "raw": 41,
+  "source": "results/s10_level.json → grid (length)"
+ },
+ "lv_grid_lo": {
+  "value": "0.01",
+  "raw": 0.01,
+  "source": "results/s10_level.json → grid[0]"
+ },
+ "lv_grid_hi": {
+  "value": "100",
+  "raw": 100.0,
+  "source": "results/s10_level.json → grid[-1]"
+ },
+ "lv_wide_k": {
+  "value": "20",
+  "raw": 20,
+  "source": "configs/amendment_02.json → 25 devices minus the held-out and 4 training devices"
+ },
+ "nb_lv_A4_c1_err": {
+  "value": "1.19",
+  "raw": 1.1913039918061383,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_c1.median_error"
+ },
+ "nb_lv_A4_c1_fpr": {
+  "value": "3.5",
+  "raw": 3.5219342372383875,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_c1.median_mean_fpr ×100"
+ },
+ "nb_lv_A4_own_err": {
+  "value": "1.25",
+  "raw": 1.2520393003701387,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_own.median_error"
+ },
+ "nb_lv_A4_own_fpr": {
+  "value": "15.5",
+  "raw": 15.513729223109026,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_own.median_mean_fpr ×100"
+ },
+ "nb_lv_A4_cmin": {
+  "value": "0.16",
+  "raw": 0.15848931924611134,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_own.c (min)"
+ },
+ "nb_lv_A4_cmax": {
+  "value": "0.63",
+  "raw": 0.6309573444801932,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_own.c (max)"
+ },
+ "nb_lv_C4_c1_err": {
+  "value": "1.29",
+  "raw": 1.2856469019805723,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_c1.median_error"
+ },
+ "nb_lv_C4_c1_fpr": {
+  "value": "14.2",
+  "raw": 14.194691805656273,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_c1.median_mean_fpr ×100"
+ },
+ "nb_lv_C4_own_err": {
+  "value": "1.27",
+  "raw": 1.2731268733099996,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_own.median_error"
+ },
+ "nb_lv_C4_own_fpr": {
+  "value": "17.3",
+  "raw": 17.335324147933285,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_own.median_mean_fpr ×100"
+ },
+ "nb_lv_C4_cmin": {
+  "value": "0.40",
+  "raw": 0.3981071705534972,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_own.c (min)"
+ },
+ "nb_lv_C4_cmax": {
+  "value": "1.00",
+  "raw": 1.0,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_own.c (max)"
+ },
+ "nb_lv_k1_c1_err": {
+  "value": "1.23",
+  "raw": 1.230180982397189,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_c1.median_error"
+ },
+ "nb_lv_k1_c1_fpr": {
+  "value": "16.9",
+  "raw": 16.8787121102248,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_c1.median_mean_fpr ×100"
+ },
+ "nb_lv_k1_own_err": {
+  "value": "1.24",
+  "raw": 1.2382184328773074,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_own.median_error"
+ },
+ "nb_lv_k1_own_fpr": {
+  "value": "23.9",
+  "raw": 23.879564902102974,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_own.median_mean_fpr ×100"
+ },
+ "nb_lv_k1_cmin": {
+  "value": "0.40",
+  "raw": 0.3981071705534972,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_own.c (min)"
+ },
+ "nb_lv_k1_cmax": {
+  "value": "1.00",
+  "raw": 1.0,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_own.c (max)"
+ },
+ "nb_lv_A1_neg": {
+  "value": "3",
+  "raw": 3,
+  "source": "results/s10_level.json → N-BaIoT.A1_A4own_vs_C4own.lower"
+ },
+ "nb_lv_A1_med": {
+  "value": "0.02",
+  "raw": 0.023549782357223936,
+  "source": "results/s10_level.json → N-BaIoT.A1_A4own_vs_C4own.median"
+ },
+ "nb_lv_A1_lo": {
+  "value": "\\ensuremath{-}0.10",
+  "raw": -0.10185097964948464,
+  "source": "results/s10_level.json → N-BaIoT.A1_A4own_vs_C4own.ci[0]"
+ },
+ "nb_lv_A1_hi": {
+  "value": "0.07",
+  "raw": 0.07309041773828318,
+  "source": "results/s10_level.json → N-BaIoT.A1_A4own_vs_C4own.ci[1]"
+ },
+ "nb_lv_A1_p": {
+  "value": "0.674",
+  "raw": 0.673828125,
+  "source": "results/s10_level.json → N-BaIoT.A1_A4own_vs_C4own.p_less"
+ },
+ "nb_lv_A2_neg": {
+  "value": "6",
+  "raw": 6,
+  "source": "results/s10_level.json → N-BaIoT.A2_A4c1_vs_C4own.lower"
+ },
+ "nb_lv_A2_med": {
+  "value": "\\ensuremath{-}0.17",
+  "raw": -0.1695892430447966,
+  "source": "results/s10_level.json → N-BaIoT.A2_A4c1_vs_C4own.median"
+ },
+ "nb_lv_A2_lo": {
+  "value": "\\ensuremath{-}0.34",
+  "raw": -0.3438932724580809,
+  "source": "results/s10_level.json → N-BaIoT.A2_A4c1_vs_C4own.ci[0]"
+ },
+ "nb_lv_A2_hi": {
+  "value": "0.20",
+  "raw": 0.19833532148403488,
+  "source": "results/s10_level.json → N-BaIoT.A2_A4c1_vs_C4own.ci[1]"
+ },
+ "nb_lv_A2_p": {
+  "value": "0.150",
+  "raw": 0.150390625,
+  "source": "results/s10_level.json → N-BaIoT.A2_A4c1_vs_C4own.p_less"
+ },
+ "nb_lv_A3_neg": {
+  "value": "5",
+  "raw": 5,
+  "source": "results/s10_level.json → N-BaIoT.A3_A4own_vs_k1own.lower"
+ },
+ "nb_lv_A3_med": {
+  "value": "0.00",
+  "raw": -0.0037503000454714996,
+  "source": "results/s10_level.json → N-BaIoT.A3_A4own_vs_k1own.median"
+ },
+ "nb_lv_A3_lo": {
+  "value": "\\ensuremath{-}0.16",
+  "raw": -0.16419272352930192,
+  "source": "results/s10_level.json → N-BaIoT.A3_A4own_vs_k1own.ci[0]"
+ },
+ "nb_lv_A3_hi": {
+  "value": "0.23",
+  "raw": 0.23388172137083685,
+  "source": "results/s10_level.json → N-BaIoT.A3_A4own_vs_k1own.ci[1]"
+ },
+ "nb_lv_A3p_neg": {
+  "value": "6",
+  "raw": 6,
+  "source": "results/s10_level.json → N-BaIoT.A3_A4c1_vs_k1own.lower"
+ },
+ "nb_lv_A3p_med": {
+  "value": "\\ensuremath{-}0.24",
+  "raw": -0.24220266684762826,
+  "source": "results/s10_level.json → N-BaIoT.A3_A4c1_vs_k1own.median"
+ },
+ "nb_lv_A3p_lo": {
+  "value": "\\ensuremath{-}0.41",
+  "raw": -0.40674084122269305,
+  "source": "results/s10_level.json → N-BaIoT.A3_A4c1_vs_k1own.ci[0]"
+ },
+ "nb_lv_A3p_hi": {
+  "value": "0.40",
+  "raw": 0.3976467675380062,
+  "source": "results/s10_level.json → N-BaIoT.A3_A4c1_vs_k1own.ci[1]"
+ },
+ "nb_lv_B1_err": {
+  "value": "1.55",
+  "raw": 1.5523720708977335,
+  "source": "results/s10_level.json → N-BaIoT.B1.median_error"
+ },
+ "nb_lv_B1_fpr": {
+  "value": "0.5",
+  "raw": 0.5414805594200777,
+  "source": "results/s10_level.json → N-BaIoT.B1.median_mean_fpr ×100"
+ },
+ "nb_lv_B1_A4lower": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/s10_level.json → N-BaIoT.B1.A4_vs.lower"
+ },
+ "nb_lv_B2_err": {
+  "value": "1.39",
+  "raw": 1.3860598963336481,
+  "source": "results/s10_level.json → N-BaIoT.B2.median_error"
+ },
+ "nb_lv_B2_fpr": {
+  "value": "10.2",
+  "raw": 10.214358936808962,
+  "source": "results/s10_level.json → N-BaIoT.B2.median_mean_fpr ×100"
+ },
+ "nb_lv_B2_A4lower": {
+  "value": "8",
+  "raw": 8,
+  "source": "results/s10_level.json → N-BaIoT.B2.A4_vs.lower"
+ },
+ "nb_never_err": {
+  "value": "2.54",
+  "raw": 2.5400916115325627,
+  "source": "results/s10_level.json → N-BaIoT.never_alarm_median_error"
+ },
+ "nb_never_better": {
+  "value": "7",
+  "raw": 7,
+  "source": "results/s10_level.json → N-BaIoT.never_alarm_lower_abs_error_than_A4"
+ },
+ "un_lv_A4_c1_err": {
+  "value": "1.05",
+  "raw": 1.0508935501257994,
+  "source": "results/s10_level.json → UNSW.arms.A4_c1.median_error"
+ },
+ "un_lv_A4_c1_fpr": {
+  "value": "3.0",
+  "raw": 3.0446345979360148,
+  "source": "results/s10_level.json → UNSW.arms.A4_c1.median_mean_fpr ×100"
+ },
+ "un_lv_A4_own_err": {
+  "value": "1.10",
+  "raw": 1.0987532362454635,
+  "source": "results/s10_level.json → UNSW.arms.A4_own.median_error"
+ },
+ "un_lv_A4_own_fpr": {
+  "value": "6.4",
+  "raw": 6.390509190566796,
+  "source": "results/s10_level.json → UNSW.arms.A4_own.median_mean_fpr ×100"
+ },
+ "un_lv_A4_cmin": {
+  "value": "0.40",
+  "raw": 0.3981071705534972,
+  "source": "results/s10_level.json → UNSW.arms.A4_own.c (min)"
+ },
+ "un_lv_A4_cmax": {
+  "value": "0.50",
+  "raw": 0.5011872336272722,
+  "source": "results/s10_level.json → UNSW.arms.A4_own.c (max)"
+ },
+ "un_lv_C4_c1_err": {
+  "value": "1.20",
+  "raw": 1.1973829150212107,
+  "source": "results/s10_level.json → UNSW.arms.C4_c1.median_error"
+ },
+ "un_lv_C4_c1_fpr": {
+  "value": "10.3",
+  "raw": 10.298804609254407,
+  "source": "results/s10_level.json → UNSW.arms.C4_c1.median_mean_fpr ×100"
+ },
+ "un_lv_C4_own_err": {
+  "value": "1.14",
+  "raw": 1.1358393693486095,
+  "source": "results/s10_level.json → UNSW.arms.C4_own.median_error"
+ },
+ "un_lv_C4_own_fpr": {
+  "value": "7.9",
+  "raw": 7.903265965466488,
+  "source": "results/s10_level.json → UNSW.arms.C4_own.median_mean_fpr ×100"
+ },
+ "un_lv_C4_cmin": {
+  "value": "1.26",
+  "raw": 1.2589254117941673,
+  "source": "results/s10_level.json → UNSW.arms.C4_own.c (min)"
+ },
+ "un_lv_C4_cmax": {
+  "value": "2.51",
+  "raw": 2.51188643150958,
+  "source": "results/s10_level.json → UNSW.arms.C4_own.c (max)"
+ },
+ "un_lv_k1_c1_err": {
+  "value": "1.23",
+  "raw": 1.22851062068329,
+  "source": "results/s10_level.json → UNSW.arms.k1_c1.median_error"
+ },
+ "un_lv_k1_c1_fpr": {
+  "value": "13.3",
+  "raw": 13.34004763877382,
+  "source": "results/s10_level.json → UNSW.arms.k1_c1.median_mean_fpr ×100"
+ },
+ "un_lv_k1_own_err": {
+  "value": "1.17",
+  "raw": 1.1661310472153823,
+  "source": "results/s10_level.json → UNSW.arms.k1_own.median_error"
+ },
+ "un_lv_k1_own_fpr": {
+  "value": "6.1",
+  "raw": 6.122265893251122,
+  "source": "results/s10_level.json → UNSW.arms.k1_own.median_mean_fpr ×100"
+ },
+ "un_lv_k1_cmin": {
+  "value": "1.26",
+  "raw": 1.2589254117941673,
+  "source": "results/s10_level.json → UNSW.arms.k1_own.c (min)"
+ },
+ "un_lv_k1_cmax": {
+  "value": "3.16",
+  "raw": 3.1622776601683795,
+  "source": "results/s10_level.json → UNSW.arms.k1_own.c (max)"
+ },
+ "un_lv_A1_neg": {
+  "value": "20",
+  "raw": 20,
+  "source": "results/s10_level.json → UNSW.A1_A4own_vs_C4own.lower"
+ },
+ "un_lv_A1_med": {
+  "value": "\\ensuremath{-}0.10",
+  "raw": -0.09527400550807974,
+  "source": "results/s10_level.json → UNSW.A1_A4own_vs_C4own.median"
+ },
+ "un_lv_A1_lo": {
+  "value": "\\ensuremath{-}0.13",
+  "raw": -0.13229480879827604,
+  "source": "results/s10_level.json → UNSW.A1_A4own_vs_C4own.ci[0]"
+ },
+ "un_lv_A1_hi": {
+  "value": "\\ensuremath{-}0.04",
+  "raw": -0.03708613310314601,
+  "source": "results/s10_level.json → UNSW.A1_A4own_vs_C4own.ci[1]"
+ },
+ "un_lv_A1_p": {
+  "value": "\\ensuremath{7.0\\times 10^{-5}}",
+  "raw": 6.99460506439209e-05,
+  "source": "results/s10_level.json → UNSW.A1_A4own_vs_C4own.p_less"
+ },
+ "un_lv_A2_neg": {
+  "value": "17",
+  "raw": 17,
+  "source": "results/s10_level.json → UNSW.A2_A4c1_vs_C4own.lower"
+ },
+ "un_lv_A2_med": {
+  "value": "\\ensuremath{-}0.10",
+  "raw": -0.10303101561907069,
+  "source": "results/s10_level.json → UNSW.A2_A4c1_vs_C4own.median"
+ },
+ "un_lv_A2_lo": {
+  "value": "\\ensuremath{-}0.17",
+  "raw": -0.17461886372822333,
+  "source": "results/s10_level.json → UNSW.A2_A4c1_vs_C4own.ci[0]"
+ },
+ "un_lv_A2_hi": {
+  "value": "0.05",
+  "raw": 0.0507138001247891,
+  "source": "results/s10_level.json → UNSW.A2_A4c1_vs_C4own.ci[1]"
+ },
+ "un_lv_A2_p": {
+  "value": "0.005",
+  "raw": 0.005255401134490967,
+  "source": "results/s10_level.json → UNSW.A2_A4c1_vs_C4own.p_less"
+ },
+ "un_lv_A3_neg": {
+  "value": "21",
+  "raw": 21,
+  "source": "results/s10_level.json → UNSW.A3_A4own_vs_k1own.lower"
+ },
+ "un_lv_A3_med": {
+  "value": "\\ensuremath{-}0.09",
+  "raw": -0.08961043418565007,
+  "source": "results/s10_level.json → UNSW.A3_A4own_vs_k1own.median"
+ },
+ "un_lv_A3_lo": {
+  "value": "\\ensuremath{-}0.10",
+  "raw": -0.10372598989313242,
+  "source": "results/s10_level.json → UNSW.A3_A4own_vs_k1own.ci[0]"
+ },
+ "un_lv_A3_hi": {
+  "value": "\\ensuremath{-}0.02",
+  "raw": -0.02028356460810854,
+  "source": "results/s10_level.json → UNSW.A3_A4own_vs_k1own.ci[1]"
+ },
+ "un_lv_A3p_neg": {
+  "value": "16",
+  "raw": 16,
+  "source": "results/s10_level.json → UNSW.A3_A4c1_vs_k1own.lower"
+ },
+ "un_lv_A3p_med": {
+  "value": "\\ensuremath{-}0.04",
+  "raw": -0.04495085736047266,
+  "source": "results/s10_level.json → UNSW.A3_A4c1_vs_k1own.median"
+ },
+ "un_lv_A3p_lo": {
+  "value": "\\ensuremath{-}0.10",
+  "raw": -0.10009907159183262,
+  "source": "results/s10_level.json → UNSW.A3_A4c1_vs_k1own.ci[0]"
+ },
+ "un_lv_A3p_hi": {
+  "value": "0.00",
+  "raw": 0.004257837945471632,
+  "source": "results/s10_level.json → UNSW.A3_A4c1_vs_k1own.ci[1]"
+ },
+ "un_lv_B1_err": {
+  "value": "1.10",
+  "raw": 1.1017079398373837,
+  "source": "results/s10_level.json → UNSW.B1.median_error"
+ },
+ "un_lv_B1_fpr": {
+  "value": "1.1",
+  "raw": 1.120674304030391,
+  "source": "results/s10_level.json → UNSW.B1.median_mean_fpr ×100"
+ },
+ "un_lv_B1_A4lower": {
+  "value": "15",
+  "raw": 15,
+  "source": "results/s10_level.json → UNSW.B1.A4_vs.lower"
+ },
+ "un_lv_B2_err": {
+  "value": "1.31",
+  "raw": 1.3086075815687939,
+  "source": "results/s10_level.json → UNSW.B2.median_error"
+ },
+ "un_lv_B2_fpr": {
+  "value": "6.9",
+  "raw": 6.928949849005884,
+  "source": "results/s10_level.json → UNSW.B2.median_mean_fpr ×100"
+ },
+ "un_lv_B2_A4lower": {
+  "value": "20",
+  "raw": 20,
+  "source": "results/s10_level.json → UNSW.B2.A4_vs.lower"
+ },
+ "un_lv_B3_err": {
+  "value": "1.19",
+  "raw": 1.1917816636592389,
+  "source": "results/s10_level.json → UNSW.B3.median_error"
+ },
+ "un_lv_B3_fpr": {
+  "value": "0.1",
+  "raw": 0.14869116163115098,
+  "source": "results/s10_level.json → UNSW.B3.median_mean_fpr ×100"
+ },
+ "un_lv_B3_A4lower": {
+  "value": "15",
+  "raw": 15,
+  "source": "results/s10_level.json → UNSW.B3.A4_vs.lower"
+ },
+ "un_never_err": {
+  "value": "3.13",
+  "raw": 3.1256178761842657,
+  "source": "results/s10_level.json → UNSW.never_alarm_median_error"
+ },
+ "un_never_better": {
+  "value": "19",
+  "raw": 19,
+  "source": "results/s10_level.json → UNSW.never_alarm_lower_abs_error_than_A4"
+ },
+ "nb_lv_A4_adjbetter": {
+  "value": "4",
+  "raw": 4,
+  "source": "results/s10_per_device.csv → N-BaIoT, A4: devices with adjusted error < unadjusted error"
+ },
+ "nb_lv_C4_adjbetter": {
+  "value": "3",
+  "raw": 3,
+  "source": "results/s10_per_device.csv → N-BaIoT, C4: devices with adjusted error < unadjusted error"
+ },
+ "nb_lv_B12_neg": {
+  "value": "3",
+  "raw": 3,
+  "source": "results/s10_per_device.csv → N-BaIoT: devices with B1 error < B2 error"
+ },
+ "nb_lv_B12_med": {
+  "value": "0.15",
+  "raw": 0.15430149053103515,
+  "source": "results/s10_per_device.csv → N-BaIoT: median of B1 minus B2 error"
+ },
+ "nb_never_better_C4": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/step5_draws.csv.gz → C4: devices with mean |FPR − α| > α"
+ },
+ "nb_never_better_k1": {
+  "value": "9",
+  "raw": 9,
+  "source": "results/step5_draws.csv.gz → k1: devices with mean |FPR − α| > α"
+ },
+ "nb_never_better_T1000": {
+  "value": "5",
+  "raw": 5,
+  "source": "results/step5_draws.csv.gz → T1000: devices with mean |FPR − α| > α"
+ },
+ "nb_lp_A4_c1_lo": {
+  "value": "25",
+  "raw": 24.8,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_c1.median_share_below_half ×100"
+ },
+ "nb_lp_A4_c1_hi": {
+  "value": "60",
+  "raw": 59.599999999999994,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_c1.median_share_above_2a ×100"
+ },
+ "nb_lp_A4_c1_abs": {
+  "value": "3.3",
+  "raw": 3.3207475518366967,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_c1.median_abs_err_pp"
+ },
+ "nb_lp_A4_c1_gafgyt": {
+  "value": "54.5",
+  "raw": 54.517987600959984,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_c1.median_recall_gafgyt ×100"
+ },
+ "nb_lp_A4_c1_mirai": {
+  "value": "99.8",
+  "raw": 99.77299500000001,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_c1.median_recall_mirai ×100"
+ },
+ "nb_lp_A4_own_lo": {
+  "value": "6",
+  "raw": 6.2,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_own.median_share_below_half ×100"
+ },
+ "nb_lp_A4_own_hi": {
+  "value": "87",
+  "raw": 87.4,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_own.median_share_above_2a ×100"
+ },
+ "nb_lp_A4_own_abs": {
+  "value": "14.6",
+  "raw": 14.632900637035954,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_own.median_abs_err_pp"
+ },
+ "nb_lp_A4_own_gafgyt": {
+  "value": "54.7",
+  "raw": 54.67591629804909,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_own.median_recall_gafgyt ×100"
+ },
+ "nb_lp_A4_own_mirai": {
+  "value": "100.0",
+  "raw": 99.96757199999999,
+  "source": "results/s10_level.json → N-BaIoT.arms.A4_own.median_recall_mirai ×100"
+ },
+ "nb_lp_C4_c1_lo": {
+  "value": "22",
+  "raw": 22.400000000000002,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_c1.median_share_below_half ×100"
+ },
+ "nb_lp_C4_c1_hi": {
+  "value": "67",
+  "raw": 67.0,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_c1.median_share_above_2a ×100"
+ },
+ "nb_lp_C4_c1_abs": {
+  "value": "13.6",
+  "raw": 13.622564176939814,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_c1.median_abs_err_pp"
+ },
+ "nb_lp_C4_c1_gafgyt": {
+  "value": "54.6",
+  "raw": 54.63541869798871,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_c1.median_recall_gafgyt ×100"
+ },
+ "nb_lp_C4_c1_mirai": {
+  "value": "99.9",
+  "raw": 99.86767999999998,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_c1.median_recall_mirai ×100"
+ },
+ "nb_lp_C4_own_lo": {
+  "value": "17",
+  "raw": 16.8,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_own.median_share_below_half ×100"
+ },
+ "nb_lp_C4_own_hi": {
+  "value": "77",
+  "raw": 77.0,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_own.median_share_above_2a ×100"
+ },
+ "nb_lp_C4_own_abs": {
+  "value": "16.7",
+  "raw": 16.664298767222625,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_own.median_abs_err_pp"
+ },
+ "nb_lp_C4_own_gafgyt": {
+  "value": "55.7",
+  "raw": 55.65651958973776,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_own.median_recall_gafgyt ×100"
+ },
+ "nb_lp_C4_own_mirai": {
+  "value": "99.9",
+  "raw": 99.91989000000004,
+  "source": "results/s10_level.json → N-BaIoT.arms.C4_own.median_recall_mirai ×100"
+ },
+ "nb_lp_k1_c1_lo": {
+  "value": "19",
+  "raw": 19.2,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_c1.median_share_below_half ×100"
+ },
+ "nb_lp_k1_c1_hi": {
+  "value": "71",
+  "raw": 71.2,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_c1.median_share_above_2a ×100"
+ },
+ "nb_lp_k1_c1_abs": {
+  "value": "16.2",
+  "raw": 16.191022480058013,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_c1.median_abs_err_pp"
+ },
+ "nb_lp_k1_c1_gafgyt": {
+  "value": "54.7",
+  "raw": 54.67965965119882,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_c1.median_recall_gafgyt ×100"
+ },
+ "nb_lp_k1_c1_mirai": {
+  "value": "99.9",
+  "raw": 99.86724,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_c1.median_recall_mirai ×100"
+ },
+ "nb_lp_k1_own_lo": {
+  "value": "12",
+  "raw": 12.4,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_own.median_share_below_half ×100"
+ },
+ "nb_lp_k1_own_hi": {
+  "value": "79",
+  "raw": 79.4,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_own.median_share_above_2a ×100"
+ },
+ "nb_lp_k1_own_abs": {
+  "value": "23.0",
+  "raw": 23.02813923132705,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_own.median_abs_err_pp"
+ },
+ "nb_lp_k1_own_gafgyt": {
+  "value": "55.7",
+  "raw": 55.70102463508264,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_own.median_recall_gafgyt ×100"
+ },
+ "nb_lp_k1_own_mirai": {
+  "value": "100.0",
+  "raw": 99.95847499999998,
+  "source": "results/s10_level.json → N-BaIoT.arms.k1_own.median_recall_mirai ×100"
+ },
+ "un_lv_A4_adjbetter": {
+  "value": "14",
+  "raw": 14,
+  "source": "results/s10_per_device.csv → UNSW, A4: devices with adjusted error < unadjusted error"
+ },
+ "un_lv_C4_adjbetter": {
+  "value": "18",
+  "raw": 18,
+  "source": "results/s10_per_device.csv → UNSW, C4: devices with adjusted error < unadjusted error"
+ },
+ "un_lv_B12_neg": {
+  "value": "17",
+  "raw": 17,
+  "source": "results/s10_per_device.csv → UNSW: devices with B1 error < B2 error"
+ },
+ "un_lv_B12_med": {
+  "value": "\\ensuremath{-}0.09",
+  "raw": -0.09272737672002429,
+  "source": "results/s10_per_device.csv → UNSW: median of B1 minus B2 error"
+ },
+ "un_never_better_C4": {
+  "value": "24",
+  "raw": 24,
+  "source": "results/s6_unsw_draws.csv.gz → C4: devices with mean |FPR − α| > α"
+ },
+ "un_never_better_k1": {
+  "value": "24",
+  "raw": 24,
+  "source": "results/s6_unsw_draws.csv.gz → k1: devices with mean |FPR − α| > α"
+ },
+ "un_never_better_T1000": {
+  "value": "17",
+  "raw": 17,
+  "source": "results/s6_unsw_draws.csv.gz → T1000: devices with mean |FPR − α| > α"
+ },
+ "un_lp_A4_c1_lo": {
+  "value": "52",
+  "raw": 52.2,
+  "source": "results/s10_level.json → UNSW.arms.A4_c1.median_share_below_half ×100"
+ },
+ "un_lp_A4_c1_hi": {
+  "value": "37",
+  "raw": 37.4,
+  "source": "results/s10_level.json → UNSW.arms.A4_c1.median_share_above_2a ×100"
+ },
+ "un_lp_A4_c1_abs": {
+  "value": "2.4",
+  "raw": 2.430360835757108,
+  "source": "results/s10_level.json → UNSW.arms.A4_c1.median_abs_err_pp"
+ },
+ "un_lp_A4_own_lo": {
+  "value": "32",
+  "raw": 32.4,
+  "source": "results/s10_level.json → UNSW.arms.A4_own.median_share_below_half ×100"
+ },
+ "un_lp_A4_own_hi": {
+  "value": "55",
+  "raw": 55.2,
+  "source": "results/s10_level.json → UNSW.arms.A4_own.median_share_above_2a ×100"
+ },
+ "un_lp_A4_own_abs": {
+  "value": "6.0",
+  "raw": 5.990163805758208,
+  "source": "results/s10_level.json → UNSW.arms.A4_own.median_abs_err_pp"
+ },
+ "un_lp_C4_c1_lo": {
+  "value": "32",
+  "raw": 31.6,
+  "source": "results/s10_level.json → UNSW.arms.C4_c1.median_share_below_half ×100"
+ },
+ "un_lp_C4_c1_hi": {
+  "value": "62",
+  "raw": 62.2,
+  "source": "results/s10_level.json → UNSW.arms.C4_c1.median_share_above_2a ×100"
+ },
+ "un_lp_C4_c1_abs": {
+  "value": "9.4",
+  "raw": 9.380895717413935,
+  "source": "results/s10_level.json → UNSW.arms.C4_c1.median_abs_err_pp"
+ },
+ "un_lp_C4_own_lo": {
+  "value": "34",
+  "raw": 34.2,
+  "source": "results/s10_level.json → UNSW.arms.C4_own.median_share_below_half ×100"
+ },
+ "un_lp_C4_own_hi": {
+  "value": "56",
+  "raw": 56.2,
+  "source": "results/s10_level.json → UNSW.arms.C4_own.median_share_above_2a ×100"
+ },
+ "un_lp_C4_own_abs": {
+  "value": "8.0",
+  "raw": 7.968150679909927,
+  "source": "results/s10_level.json → UNSW.arms.C4_own.median_abs_err_pp"
+ },
+ "un_lp_k1_c1_lo": {
+  "value": "26",
+  "raw": 26.0,
+  "source": "results/s10_level.json → UNSW.arms.k1_c1.median_share_below_half ×100"
+ },
+ "un_lp_k1_c1_hi": {
+  "value": "69",
+  "raw": 69.0,
+  "source": "results/s10_level.json → UNSW.arms.k1_c1.median_share_above_2a ×100"
+ },
+ "un_lp_k1_c1_abs": {
+  "value": "12.5",
+  "raw": 12.452747534344615,
+  "source": "results/s10_level.json → UNSW.arms.k1_c1.median_abs_err_pp"
+ },
+ "un_lp_k1_own_lo": {
+  "value": "31",
+  "raw": 30.8,
+  "source": "results/s10_level.json → UNSW.arms.k1_own.median_share_below_half ×100"
+ },
+ "un_lp_k1_own_hi": {
+  "value": "54",
+  "raw": 53.800000000000004,
+  "source": "results/s10_level.json → UNSW.arms.k1_own.median_share_above_2a ×100"
+ },
+ "un_lp_k1_own_abs": {
+  "value": "6.4",
+  "raw": 6.3914492539261305,
+  "source": "results/s10_level.json → UNSW.arms.k1_own.median_abs_err_pp"
+ },
+ "seed_model": {
+  "value": "7",
+  "raw": 7,
+  "source": "src/common.py → SEED_MODEL"
+ },
+ "seed_boot": {
+  "value": "13",
+  "raw": 13,
+  "source": "src/common.py → SEED_BOOT"
+ },
+ "rec_cap": {
+  "value": "200,000",
+  "raw": 200000,
+  "source": "src/folds.py → recall_index cap"
+ },
+ "weights_n": {
+  "value": "594",
+  "raw": 594,
+  "source": "amendments/amendment_10_2026-12-31.md → models of the main setting (98 + 496)"
+ }
+}

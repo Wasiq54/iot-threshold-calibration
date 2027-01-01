@@ -1,0 +1,17 @@
+{
+ "passed": true,
+ "failures": [],
+ "jobs": 410,
+ "s1_folds": 180,
+ "s1_unique_models": 98,
+ "epochs_hit_max": 109,
+ "model_seconds": {
+  "total": 47229,
+  "max": 393.7
+ },
+ "scaler_checked": 12,
+ "determinism": {
+  "job": "AE_S1_T2389",
+  "max_rel_diff": 0.0
+ }
+}

@@ -1,0 +1,3 @@
+pass 1: 1635400 parsed, 0 skipped, s = 9 (35 s)
+pass 2: 1000000/1635400 packets (246 s)
+done: 181712 rows, 378.3 s

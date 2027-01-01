@@ -1,0 +1,53 @@
+{
+ "per_device": {
+  "1": {
+   "benign": 49548,
+   "attack": 968750,
+   "attack_files": 10
+  },
+  "2": {
+   "benign": 13113,
+   "attack": 822763,
+   "attack_files": 10
+  },
+  "3": {
+   "benign": 39100,
+   "attack": 316400,
+   "attack_files": 5
+  },
+  "4": {
+   "benign": 175240,
+   "attack": 923437,
+   "attack_files": 10
+  },
+  "5": {
+   "benign": 62154,
+   "attack": 766106,
+   "attack_files": 10
+  },
+  "6": {
+   "benign": 98514,
+   "attack": 738377,
+   "attack_files": 10
+  },
+  "7": {
+   "benign": 52150,
+   "attack": 323072,
+   "attack_files": 5
+  },
+  "8": {
+   "benign": 46585,
+   "attack": 816471,
+   "attack_files": 10
+  },
+  "9": {
+   "benign": 19528,
+   "attack": 831298,
+   "attack_files": 10
+  }
+ },
+ "total_rows": 7062606,
+ "max_rel_cast_error": 5.960454885227567e-08,
+ "failures": [],
+ "passed": true
+}
